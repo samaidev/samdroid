@@ -1,0 +1,442 @@
+[    0.000000] Linux version 4.19.110-android-x86_64-g066cc1d (lh@android-x86) (gcc version 4.6 20120106 (prerelease) (GCC)) #1 SMP PREEMPT Wed Mar 25 11:32:46 CST 2020
+[    0.000000] Command line: console=ttyS0 AUTO_INSTALL=0 androidboot.hardware=android_x86_64
+[    0.000000] KERNEL supported cpus:
+[    0.000000]   Intel GenuineIntel
+[    0.000000]   AMD AuthenticAMD
+[    0.000000]   Centaur CentaurHauls
+[    0.000000] x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'
+[    0.000000] x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'
+[    0.000000] x86/fpu: Enabled xstate features 0x3, context size is 576 bytes, using 'standard' format.
+[    0.000000] BIOS-provided physical RAM map:
+[    0.000000] BIOS-e820: [mem 0x0000000000000000-0x000000000009fbff] usable
+[    0.000000] BIOS-e820: [mem 0x000000000009fc00-0x000000000009ffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000000f0000-0x00000000000fffff] reserved
+[    0.000000] BIOS-e820: [mem 0x0000000000100000-0x000000007ffdafff] usable
+[    0.000000] BIOS-e820: [mem 0x000000007ffdb000-0x000000007fffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000feffc000-0x00000000feffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000fffc0000-0x00000000ffffffff] reserved
+[    0.000000] NX (Execute Disable) protection: active
+[    0.000000] SMBIOS 2.8 present.
+[    0.000000] DMI: QEMU Standard PC (i440FX + PIIX, 1996), BIOS 1.16.3-debian-1.16.3-2 04/01/2014
+[    0.000000] Hypervisor detected: KVM
+[    0.000000] kvm-clock: Using msrs 4b564d01 and 4b564d00
+[    0.000001] kvm-clock: cpu 0, msr 26cc8001, primary cpu clock
+[    0.000001] kvm-clock: using sched offset of 831881879 cycles
+[    0.000005] clocksource: kvm-clock: mask: 0xffffffffffffffff max_cycles: 0x1cd42e4dffb, max_idle_ns: 881590591483 ns
+[    0.000049] tsc: Detected 1396.766 MHz processor
+[    0.006780] last_pfn = 0x7ffdb max_arch_pfn = 0x400000000
+[    0.006894] x86/PAT: Configuration [0-7]: WB  WC  UC- UC  WB  WP  UC- WT  
+[    0.037465] found SMP MP-table at [mem 0x000f5470-0x000f547f]
+[    0.037595] Using GB pages for direct mapping
+[    0.037746] RAMDISK: [mem 0x7fe84000-0x7ffcffff]
+[    0.037807] ACPI: Early table checksum verification disabled
+[    0.037912] ACPI: RSDP 0x00000000000F52A0 000014 (v00 BOCHS )
+[    0.037920] ACPI: RSDT 0x000000007FFE2404 000034 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.037931] ACPI: FACP 0x000000007FFE22B0 000074 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.037942] ACPI: DSDT 0x000000007FFE0040 002270 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.037950] ACPI: FACS 0x000000007FFE0000 000040
+[    0.037956] ACPI: APIC 0x000000007FFE2324 000080 (v03 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.037963] ACPI: HPET 0x000000007FFE23A4 000038 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.037970] ACPI: WAET 0x000000007FFE23DC 000028 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.038038] Zone ranges:
+[    0.038041]   DMA      [mem 0x0000000000001000-0x0000000000ffffff]
+[    0.038044]   DMA32    [mem 0x0000000001000000-0x000000007ffdafff]
+[    0.038047]   Normal   empty
+[    0.038049] Movable zone start for each node
+[    0.038050] Early memory node ranges
+[    0.038052]   node   0: [mem 0x0000000000001000-0x000000000009efff]
+[    0.038054]   node   0: [mem 0x0000000000100000-0x000000007ffdafff]
+[    0.038698] Zeroed struct page in unavailable ranges: 135 pages
+[    0.038702] Initmem setup node 0 [mem 0x0000000000001000-0x000000007ffdafff]
+[    0.073043] ACPI: PM-Timer IO Port: 0x608
+[    0.073066] ACPI: LAPIC_NMI (acpi_id[0xff] dfl dfl lint[0x1])
+[    0.073156] IOAPIC[0]: apic_id 0, version 17, address 0xfec00000, GSI 0-23
+[    0.073162] ACPI: INT_SRC_OVR (bus 0 bus_irq 0 global_irq 2 dfl dfl)
+[    0.073165] ACPI: INT_SRC_OVR (bus 0 bus_irq 5 global_irq 5 high level)
+[    0.073167] ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 high level)
+[    0.073170] ACPI: INT_SRC_OVR (bus 0 bus_irq 10 global_irq 10 high level)
+[    0.073172] ACPI: INT_SRC_OVR (bus 0 bus_irq 11 global_irq 11 high level)
+[    0.073185] Using ACPI (MADT) for SMP configuration information
+[    0.073189] ACPI: HPET id: 0x8086a201 base: 0xfed00000
+[    0.073205] smpboot: Allowing 2 CPUs, 0 hotplug CPUs
+[    0.073240] [mem 0x80000000-0xfeffbfff] available for PCI devices
+[    0.073242] Booting paravirtualized kernel on KVM
+[    0.073247] clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1910969940391419 ns
+[    0.073254] setup_percpu: NR_CPUS:8 nr_cpumask_bits:8 nr_cpu_ids:2 nr_node_ids:1
+[    0.073843] percpu: Embedded 43 pages/cpu s138648 r8192 d29288 u1048576
+[    0.073892] KVM setup async PF for cpu 0
+[    0.073903] kvm-stealtime: cpu 0, msr 7da15240
+[    0.073909] Built 1 zonelists, mobility grouping on.  Total pages: 515940
+[    0.073911] Kernel command line: console=ttyS0 AUTO_INSTALL=0 androidboot.hardware=android_x86_64
+[    0.075349] Dentry cache hash table entries: 262144 (order: 9, 2097152 bytes)
+[    0.075856] Inode-cache hash table entries: 131072 (order: 8, 1048576 bytes)
+[    0.075980] mem auto-init: stack:off, heap alloc:off, heap free:off
+[    0.087509] Memory: 2034868K/2096612K available (12319K kernel code, 1182K rwdata, 3684K rodata, 1492K init, 1336K bss, 61744K reserved, 0K cma-reserved)
+[    0.088944] ftrace: allocating 37405 entries in 147 pages
+[    0.155059] rcu: Preemptible hierarchical RCU implementation.
+[    0.155066] rcu: 	RCU restricting CPUs from NR_CPUS=8 to nr_cpu_ids=2.
+[    0.155069] 	Tasks RCU enabled.
+[    0.155071] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=2
+[    0.155599] NR_IRQS: 4352, nr_irqs: 440, preallocated irqs: 16
+[    0.156642] random: random: get_random_bytes called from start_kernel+0x369/0x57e with crng_init=0
+[    0.356235] Console: colour VGA+ 80x25
+[    1.993727] console [ttyS0] enabled
+[    2.005849] ACPI: Core revision 20181003
+[    2.014164] clocksource: hpet: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604467 ns
+[    2.050909] APIC: Switch to symmetric I/O mode setup
+[    2.065659] KVM setup pv IPIs
+[    2.088442] ..TIMER: vector=0x30 apic1=0 pin1=2 apic2=-1 pin2=-1
+[    2.114969] clocksource: tsc-early: mask: 0xffffffffffffffff max_cycles: 0x1422315cd49, max_idle_ns: 440795270477 ns
+[    2.159268] Calibrating delay loop (skipped) preset value.. 2793.53 BogoMIPS (lpj=1396766)
+[    2.160278] pid_max: default: 32768 minimum: 301
+[    2.162357] Security Framework initialized
+[    2.163279] SELinux:  Initializing.
+[    2.164371] Mount-cache hash table entries: 4096 (order: 3, 32768 bytes)
+[    2.165288] Mountpoint-cache hash table entries: 4096 (order: 3, 32768 bytes)
+[    2.167613] x86/cpu: Activated the Intel User Mode Instruction Prevention (UMIP) CPU feature
+[    2.168415] Last level iTLB entries: 4KB 0, 2MB 0, 4MB 0
+[    2.169275] Last level dTLB entries: 4KB 0, 2MB 0, 4MB 0, 1GB 0
+[    2.170284] Spectre V1 : Mitigation: usercopy/swapgs barriers and __user pointer sanitization
+[    2.171324] Spectre V2 : Spectre mitigation: kernel not compiled with retpoline; no mitigation available!
+[    2.171329] Speculative Store Bypass: Mitigation: Speculative Store Bypass disabled via prctl and seccomp
+[    2.173277] MDS: Mitigation: Clear CPU buffers
+[    2.175396] Freeing SMP alternatives memory: 28K
+[    2.178722] smpboot: CPU0: Intel(R) Celeron(R) 2957U @ 1.40GHz (family: 0x6, model: 0x45, stepping: 0x1)
+[    2.185301] Performance Events: Haswell events, full-width counters, Intel PMU driver.
+[    2.186330] ... version:                2
+[    2.187283] ... bit width:              48
+[    2.188316] ... generic registers:      8
+[    2.189283] ... value mask:             0000ffffffffffff
+[    2.190282] ... max period:             00007fffffffffff
+[    2.191281] ... fixed-purpose events:   3
+[    2.192283] ... event mask:             00000007000000ff
+[    2.195293] rcu: Hierarchical SRCU implementation.
+[    2.203305] smp: Bringing up secondary CPUs ...
+[    2.213366] x86: Booting SMP configuration:
+[    2.214287] .... node  #0, CPUs:      #1
+[    2.000218] kvm-clock: cpu 1, msr 26cc8041, secondary cpu clock
+[    2.000218] x86/cpu: Activated the Intel User Mode Instruction Prevention (UMIP) CPU feature
+[    2.242274] KVM setup async PF for cpu 1
+[    2.242274] kvm-stealtime: cpu 1, msr 7db15240
+[    2.263282] smp: Brought up 1 node, 2 CPUs
+[    2.264307] smpboot: Max logical packages: 1
+[    2.265352] smpboot: Total of 2 processors activated (5587.06 BogoMIPS)
+[    2.267318] CPU1: update max cpu_capacity 1024
+[    2.269265] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1911260446275000 ns
+[    2.269333] futex hash table entries: 512 (order: 3, 32768 bytes)
+[    2.270265] CPU1: update max cpu_capacity 1024
+[    2.271477] pinctrl core: initialized pinctrl subsystem
+[    2.273540] RTC time: 10:05:54, date: 12/04/26
+[    2.276460] NET: Registered protocol family 16
+[    2.278331] schedtune: configured to support 6 boost groups
+[    2.279480] audit: initializing netlink subsys (disabled)
+[    2.283025] audit: type=2000 audit(1796378752.562:1): state=initialized audit_enabled=0 res=1
+[    2.283298] cpuidle: using governor ladder
+[    2.284265] cpuidle: using governor menu
+[    2.300797] KVM setup pv remote TLB flush
+[    2.309409] ACPI: bus type PCI registered
+[    2.318306] acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5
+[    2.329519] PCI: Using configuration type 1 for base access
+[    2.341367] core: PMU erratum BJ122, BV98, HSD29 workaround disabled, HT off
+[    2.372651] cryptd: max_cpu_qlen set to 1000
+[    2.377563] ACPI: Added _OSI(Module Device)
+[    2.387324] ACPI: Added _OSI(Processor Device)
+[    2.388306] ACPI: Added _OSI(3.0 _SCP Extensions)
+[    2.389367] ACPI: Added _OSI(Processor Aggregator Device)
+[    2.390292] ACPI: Added _OSI(Linux-Dell-Video)
+[    2.391585] ACPI: Added _OSI(Linux-Lenovo-NV-HDMI-Audio)
+[    2.394969] ACPI: 1 ACPI AML tables successfully acquired and loaded
+[    2.400730] ACPI: Interpreter enabled
+[    2.401313] ACPI: (supports S0 S3 S5)
+[    2.403029] ACPI: Using IOAPIC for interrupt routing
+[    2.403395] PCI: Using host bridge windows from ACPI; if necessary, use "pci=nocrs" and report a bug
+[    2.404607] ACPI: Enabled 2 GPEs in block 00 to 0F
+[    2.413680] ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00-ff])
+[    2.415109] acpi PNP0A03:00: _OSC: OS supports [ASPM ClockPM Segments MSI]
+[    2.415315] acpi PNP0A03:00: _OSC failed (AE_NOT_FOUND); disabling ASPM
+[    2.416332] acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended PCI configuration space under this bridge.
+[    2.417952] acpiphp: Slot [3] registered
+[    2.418495] acpiphp: Slot [4] registered
+[    2.419512] acpiphp: Slot [5] registered
+[    2.420484] acpiphp: Slot [6] registered
+[    2.422350] acpiphp: Slot [7] registered
+[    2.423570] acpiphp: Slot [8] registered
+[    2.424509] acpiphp: Slot [9] registered
+[    2.425458] acpiphp: Slot [10] registered
+[    2.426505] acpiphp: Slot [11] registered
+[    2.427623] acpiphp: Slot [12] registered
+[    2.428484] acpiphp: Slot [13] registered
+[    2.429571] acpiphp: Slot [14] registered
+[    2.430578] acpiphp: Slot [15] registered
+[    2.431533] acpiphp: Slot [16] registered
+[    2.432946] acpiphp: Slot [17] registered
+[    2.433623] acpiphp: Slot [18] registered
+[    2.434648] acpiphp: Slot [19] registered
+[    2.435540] acpiphp: Slot [20] registered
+[    2.436581] acpiphp: Slot [21] registered
+[    2.437708] acpiphp: Slot [22] registered
+[    2.439574] acpiphp: Slot [23] registered
+[    2.440626] acpiphp: Slot [24] registered
+[    2.441572] acpiphp: Slot [25] registered
+[    2.442548] acpiphp: Slot [26] registered
+[    2.443550] acpiphp: Slot [27] registered
+[    2.444570] acpiphp: Slot [28] registered
+[    2.445581] acpiphp: Slot [29] registered
+[    2.447227] acpiphp: Slot [30] registered
+[    2.447565] acpiphp: Slot [31] registered
+[    2.448342] PCI host bridge to bus 0000:00
+[    2.449371] pci_bus 0000:00: root bus resource [io  0x0000-0x0cf7 window]
+[    2.450289] pci_bus 0000:00: root bus resource [io  0x0d00-0xffff window]
+[    2.451367] pci_bus 0000:00: root bus resource [mem 0x000a0000-0x000bffff window]
+[    2.452286] pci_bus 0000:00: root bus resource [mem 0x80000000-0xfebfffff window]
+[    2.453366] pci_bus 0000:00: root bus resource [mem 0x100000000-0x17fffffff window]
+[    2.454285] pci_bus 0000:00: root bus resource [bus 00-ff]
+[    2.471285] pci 0000:00:01.1: legacy IDE quirk: reg 0x10: [io  0x01f0-0x01f7]
+[    2.472286] pci 0000:00:01.1: legacy IDE quirk: reg 0x14: [io  0x03f6]
+[    2.473370] pci 0000:00:01.1: legacy IDE quirk: reg 0x18: [io  0x0170-0x0177]
+[    2.474289] pci 0000:00:01.1: legacy IDE quirk: reg 0x1c: [io  0x0376]
+[    2.490630] pci 0000:00:01.3: quirk: [io  0x0600-0x063f] claimed by PIIX4 ACPI
+[    2.491355] pci 0000:00:01.3: quirk: [io  0x0700-0x070f] claimed by PIIX4 SMB
+[    2.544180] ACPI: PCI Interrupt Link [LNKA] (IRQs 5 *10 11)
+[    2.544761] ACPI: PCI Interrupt Link [LNKB] (IRQs 5 *10 11)
+[    2.545739] ACPI: PCI Interrupt Link [LNKC] (IRQs 5 10 *11)
+[    2.546787] ACPI: PCI Interrupt Link [LNKD] (IRQs 5 10 *11)
+[    2.548542] ACPI: PCI Interrupt Link [LNKS] (IRQs *9)
+[    2.551596] pci 0000:00:02.0: vgaarb: setting as boot VGA device
+[    2.552265] pci 0000:00:02.0: vgaarb: VGA device added: decodes=io+mem,owns=io+mem,locks=none
+[    2.552312] pci 0000:00:02.0: vgaarb: bridge control possible
+[    2.553281] vgaarb: loaded
+[    2.554582] SCSI subsystem initialized
+[    2.556412] ACPI: bus type USB registered
+[    2.557380] usbcore: registered new interface driver usbfs
+[    2.558407] usbcore: registered new interface driver hub
+[    2.559364] usbcore: registered new device driver usb
+[    2.560392] media: Linux media interface: v0.10
+[    2.561329] videodev: Linux video capture interface: v2.00
+[    2.562378] pps_core: LinuxPPS API ver. 1 registered
+[    2.563281] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    2.564339] PTP clock support registered
+[    2.566412] PCI: Using ACPI for IRQ routing
+[    2.570249] hpet0: at MMIO 0xfed00000, IRQs 2, 8, 0
+[    2.570286] hpet0: 3 comparators, 64-bit 100.000000 MHz counter
+[    2.574375] clocksource: Switched to clocksource kvm-clock
+[    2.603940] VFS: Disk quotas dquot_6.6.0
+[    2.608645] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    2.619321] pnp: PnP ACPI init
+[    2.623196] pnp: PnP ACPI: found 6 devices
+[    2.653070] clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns
+[    2.672574] NET: Registered protocol family 2
+[    2.693066] tcp_listen_portaddr_hash hash table entries: 1024 (order: 2, 16384 bytes)
+[    2.712619] TCP established hash table entries: 16384 (order: 5, 131072 bytes)
+[    2.731565] TCP bind hash table entries: 16384 (order: 6, 262144 bytes)
+[    2.752582] TCP: Hash tables configured (established 16384 bind 16384)
+[    2.769032] UDP hash table entries: 1024 (order: 3, 32768 bytes)
+[    2.801216] UDP-Lite hash table entries: 1024 (order: 3, 32768 bytes)
+[    2.823342] NET: Registered protocol family 1
+[    2.835061] pci 0000:00:01.0: PIIX3: Enabling Passive Release
+[    2.855149] pci 0000:00:00.0: quirk_passive_release+0x0/0xa0 took 22745 usecs
+[    2.864491] pci 0000:00:00.0: Limiting direct PCI/PCI transfers
+[    2.882920] pci 0000:00:00.0: quirk_natoma+0x0/0x40 took 17990 usecs
+[    2.903582] pci 0000:00:01.0: Activating ISA DMA hang workarounds
+[    2.918420] pci 0000:00:01.0: quirk_isa_dma_hangs+0x0/0x40 took 14483 usecs
+[    2.951660] PCI Interrupt Link [LNKD] enabled at IRQ 11
+[    2.982232] pci 0000:00:01.2: quirk_usb_early_handoff+0x0/0x720 took 33292 usecs
+[    3.001540] pci 0000:00:02.0: Video device with shadowed ROM at [mem 0x000c0000-0x000dffff]
+[    3.040024] pci 0000:00:02.0: pci_fixup_video+0x0/0x110 took 37708 usecs
+[    3.084465] Trying to unpack rootfs image as initramfs...
+[    3.241422] Freeing initrd memory: 1328K
+[    3.259793] RAPL PMU: API unit is 2^-32 Joules, 4 fixed counters, 10737418240 ms ovfl timer
+[    3.302655] RAPL PMU: hw unit of domain pp0-core 2^-0 Joules
+[    3.343853] RAPL PMU: hw unit of domain package 2^-0 Joules
+[    3.360292] RAPL PMU: hw unit of domain dram 2^-0 Joules
+[    3.374610] RAPL PMU: hw unit of domain pp1-gpu 2^-0 Joules
+[    3.386817] clocksource: tsc: mask: 0xffffffffffffffff max_cycles: 0x1422315cd49, max_idle_ns: 440795270477 ns
+[    3.411053] Initialise system trusted keyrings
+[    3.426512] workingset: timestamp_bits=45 max_order=19 bucket_order=0
+[    3.443781] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    3.457136] fuse init (API version 7.27)
+[    3.576438] NET: Registered protocol family 38
+[    3.585686] Key type asymmetric registered
+[    3.596446] Asymmetric key parser 'x509' registered
+[    3.606254] io scheduler noop registered
+[    3.614716] io scheduler deadline registered
+[    3.622721] io scheduler cfq registered (default)
+[    3.634331] io scheduler mq-deadline registered
+[    3.641633] io scheduler kyber registered
+[    3.655977] input: Power Button as /devices/LNXSYSTM:00/LNXPWRBN:00/input/input0
+[    3.673554] ACPI: Power Button [PWRF]
+[    3.706356] Serial: 8250/16550 driver, 4 ports, IRQ sharing enabled
+[    3.761450] 00:04: ttyS0 at I/O 0x3f8 (irq = 4, base_baud = 115200) is a 16550A
+[    3.773768] Linux agpgart interface v0.103
+[    3.781779] brd: module loaded
+[    3.793748] loop: module loaded
+[    3.825620] virtio_blk virtio0: [vda] 16777216 512-byte logical blocks (8.59 GB/8.00 GiB)
+[    3.843336] VMware PVSCSI driver - version 1.0.7.0-k
+[    3.848022] hv_vmbus: registering driver hv_storvsc
+[    3.865933] scsi host0: ata_piix
+[    3.870333] scsi host1: ata_piix
+[    3.877633] ata1: PATA max MWDMA2 cmd 0x1f0 ctl 0x3f6 bmdma 0xc0e0 irq 14
+[    3.887455] ata2: PATA max MWDMA2 cmd 0x170 ctl 0x376 bmdma 0xc0e8 irq 15
+[    3.899752] tun: Universal TUN/TAP device driver, 1.6
+[    3.904781] Fusion MPT base driver 3.04.20
+[    3.908852] Copyright (c) 1999-2008 LSI Corporation
+[    3.922661] Fusion MPT SPI Host driver 3.04.20
+[    3.926575] ehci_hcd: USB 2.0 'Enhanced' Host Controller (EHCI) Driver
+[    3.932742] ehci-pci: EHCI PCI platform driver
+[    3.936504] ohci_hcd: USB 1.1 'Open' Host Controller (OHCI) Driver
+[    3.946180] ohci-pci: OHCI PCI platform driver
+[    3.954762] uhci_hcd: USB Universal Host Controller Interface driver
+[    3.967721] uhci_hcd 0000:00:01.2: UHCI Host Controller
+[    3.972589] uhci_hcd 0000:00:01.2: new USB bus registered, assigned bus number 1
+[    3.978404] uhci_hcd 0000:00:01.2: detected 2 ports
+[    3.986749] uhci_hcd 0000:00:01.2: irq 11, io base 0x0000c0c0
+[    4.013714] usb usb1: New USB device found, idVendor=1d6b, idProduct=0001, bcdDevice= 4.19
+[    4.051879] usb usb1: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[    4.073514] usb usb1: Product: UHCI Host Controller
+[    4.073519] usb usb1: Manufacturer: Linux 4.19.110-android-x86_64-g066cc1d uhci_hcd
+[    4.092191] ata2.00: ATAPI: QEMU DVD-ROM, 2.5+, max UDMA/100
+[    4.127132] usb usb1: SerialNumber: 0000:00:01.2
+[    4.127354] hub 1-0:1.0: USB hub found
+[    4.127369] hub 1-0:1.0: 2 ports detected
+[    4.127766] usbcore: registered new interface driver usb-storage
+[    4.127776] usbcore: registered new interface driver ums-alauda
+[    4.127784] usbcore: registered new interface driver ums-cypress
+[    4.127792] usbcore: registered new interface driver ums-datafab
+[    4.127800] usbcore: registered new interface driver ums_eneub6250
+[    4.127809] usbcore: registered new interface driver ums-freecom
+[    4.127817] usbcore: registered new interface driver ums-isd200
+[    4.127825] usbcore: registered new interface driver ums-jumpshot
+[    4.127833] usbcore: registered new interface driver ums-onetouch
+[    4.127843] usbcore: registered new interface driver ums-realtek
+[    4.127850] usbcore: registered new interface driver ums-sddr09
+[    4.127882] usbcore: registered new interface driver ums-sddr55
+[    4.127891] usbcore: registered new interface driver ums-usbat
+[    4.127946] i8042: PNP: PS/2 Controller [PNP0303:KBD,PNP0f13:MOU] at 0x60,0x64 irq 1,12
+[    4.152505] serio: i8042 KBD port at 0x60,0x64 irq 1
+[    4.523989] scsi 1:0:0:0: CD-ROM            QEMU     QEMU DVD-ROM     2.5+ PQ: 0 ANSI: 5
+[    4.532128] serio: i8042 AUX port at 0x60,0x64 irq 12
+[    4.601018] hv_vmbus: registering driver hyperv_keyboard
+[    4.607335] sr 1:0:0:0: [sr0] scsi3-mmc drive: 4x/4x cd/rw xa/form2 tray
+[    4.627738] mousedev: PS/2 mouse device common for all mice
+[    4.654493] cdrom: Uniform CD-ROM driver Revision: 3.20
+[    4.673632] rtc_cmos 00:05: RTC can wake from S4
+[    4.714804] rtc_cmos 00:05: registered as rtc0
+[    4.733082] rtc_cmos 00:05: setting system clock to 2026-12-04 10:05:57 UTC (1796378757)
+[    4.736000] sr 1:0:0:0: Attached scsi generic sg0 type 5
+[    4.763668] rtc_cmos 00:05: alarms up to one day, y3k, 242 bytes nvram, hpet irqs
+[    4.798774] usb 1-1: new full-speed USB device number 2 using uhci_hcd
+[    4.815052] IR Sharp protocol handler initialized
+[    4.815053] IR XMP protocol handler initialized
+[    4.815118] device-mapper: uevent: version 1.0.3
+[    4.815166] device-mapper: ioctl: 4.39.0-ioctl (2018-04-03) initialised: dm-devel@redhat.com
+[    4.817373] sdhci: Secure Digital Host Controller Interface driver
+[    4.919569] sdhci: Copyright(c) Pierre Ossman
+[    4.936050] sdhci-pltfm: SDHCI platform and OF driver helper
+[    4.949201] hidraw: raw HID events driver (C) Jiri Kosina
+[    4.964351] usbcore: registered new interface driver usbhid
+[    4.979827] usbhid: USB HID core driver
+[    4.996372] ashmem: initialized
+[    5.000460] oprofile: using NMI interrupt.
+[    5.020356] xt_time: kernel timezone is -0000
+[    5.208297] Initializing XFRM netlink socket
+[    5.444089] NET: Registered protocol family 10
+[    5.557923] Segment Routing with IPv6
+[    5.584784] mip6: Mobile IPv6
+[    5.605965] sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver
+[    5.647752] NET: Registered protocol family 17
+[    5.741677] NET: Registered protocol family 15
+[    5.876795] NET: Registered protocol family 35
+[    5.891457] mce: Using 10 MCE banks
+[    5.907923] sched_clock: Marking stable (3908650703, 1999218543)->(7155486386, -1247617140)
+[    5.925907] registered taskstats version 1
+[    5.938947] Loading compiled-in X.509 certificates
+[    5.954009] Key type ._fscrypt registered
+[    5.961236] Key type .fscrypt registered
+[    5.968632] Key type fscrypt-provisioning registered
+[    6.107029] usb 1-1: New USB device found, idVendor=0627, idProduct=0001, bcdDevice= 0.00
+[    6.667872] usb 1-1: New USB device strings: Mfr=1, Product=3, SerialNumber=10
+[    7.001638] usb 1-1: Product: QEMU USB Tablet
+[    7.023313] usb 1-1: Manufacturer: QEMU
+[    7.031629] usb 1-1: SerialNumber: 28754-0000:00:01.2-1
+[    7.054729] input: QEMU QEMU USB Tablet as /devices/pci0000:00/0000:00:01.2/usb1/1-1/1-1:1.0/0003:0627:0001.0001/input/input1
+[    7.081883] hid-generic 0003:0627:0001.0001: input,hidraw0: USB HID v0.01 Mouse [QEMU QEMU USB Tablet] on usb-0000:00:01.2-1/input0
+[    7.142542]   Magic number: 6:908:71
+[    7.202755] Freeing unused kernel image memory: 1492K
+[    7.214976] Write protecting the kernel read-only data: 18432k
+[    7.258669] Freeing unused kernel image memory: 2016K
+[    7.272720] Freeing unused kernel image memory: 412K
+[    7.289674] rodata_test: all tests were successful
+[    7.307318] Run /init as init process
++ exec
++ exec
+Detecting Android-x86... found at /dev/sr0
+[1;24r[0;10m[4l[?7h[?1000h[39;49m[39;49m[37m[40m[H[J[19d[0;10;1m[36m[44m[J[H[K
+[K
+[K
+[K
+[K
+[8G[1K [0;10;1;11m[37m[47mÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ[0;10;1m[34m[47m Auto Installer [0;10;1;11m[37m[47mÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ[0;10;11m[30m[47m¿[0;10;1m[36m[44m[K
+[8G[1K [0;10;1;11m[37m[47m³[0;10m[30m[47m[59X[7;69H[0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K
+[8G[1K [0;10;1;11m[37m[47m³[0;10m[30m[47m You have chosen the AUTO installation.[20X[8;69H[0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K
+[8G[1K [0;10;1;11m[37m[47m³[0;10m[30m[47m[59X[9;69H[0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K
+[8G[1K [0;10;1;11m[37m[47m³[0;10m[30m[47m The installer will erase the whole /dev/vda and install   [0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K
+[8G[1K [0;10;1;11m[37m[47m³[0;10m[30m[47m Android-x86 to it.[40X[11;69H[0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K
+[8G[1K [0;10;1;11m[37m[47m³[0;10m[30m[47m[59X[12;69H[0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K
+[8G[1K [0;10;1;11m[37m[47m³[0;10m[30m[47m This is the last confirmation. Are you sure to do so?     [0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K
+[8G[1K [0;10;1;11m[37m[47m³[0;10m[30m[47m[59X[14;69H[0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K
+[8G[1K [0;10;1;11m[37m[47mÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ[0;10;11m[30m[47m´[0;10;1m[30m[40m  [36m[44m[K
+[8G[1K [0;10;1;11m[37m[47m³[0;10m[30m[47m[17X[16;27H<[0;10;1m[30m[47m [0;10m[31m[47mY[0;10;1m[30m[47mes [0;10m[30m[47m>         [0;10;1m[37m[44m<[33m[44m [37m[44mN[33m[44mo  [37m[44m>[0;10m[30m[47m[19X[16;69H[0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K
+[8G[1K [0;10;1;11m[37m[47mÀ[0;10;11m[30m[47mÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ[0;10;1m[30m[40m  [36m[44m[K[18;10H[1K [30m[40m[61X[18;72H[36m[44m[K[16;45H[0;10m[39;49m[37m[40m[18;72H[?1000l[39;49m[24d[K[24;1H[1;24r[0;10m[4l[?7h[?1000h[39;49m[?25l[?1c[39;49m[37m[40m[H[J[17d[0;10;1m[36m[44m[J[H[K
+[K
+[K
+[K
+[K
+[K
+[K
+    [0;10;1;11m[37m[47mÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ[0;10;1m[34m[47m Formatting [0;10;1;11m[37m[47mÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ[0;10;11m[30m[47m¿[0;10;1m[36m[44m[K
+    [0;10;1;11m[37m[47m³[0;10m[30m[47m[68X[74G[0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K
+    [0;10;1;11m[37m[47m³[0;10m[30m[47m  Formatting partition vda1...[38X[74G[0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K
+    [0;10;1;11m[37m[47m³[0;10m[30m[47m[68X[74G[0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K
+    [0;10;1;11m[37m[47m³[0;10m[30m[47m  [0;10;1;11m[37m[47mÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ[0;10;11m[30m[47m¿[0;10m[30m[47m  [0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K
+    [0;10;1;11m[37m[47m³[0;10m[30m[47m  [0;10;1;11m[37m[47m³[0;10;1m[34m[47m[31X[13;40H0%[29X[13;71H[0;10;11m[30m[47m³[0;10m[30m[47m  [0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K
+    [0;10;1;11m[37m[47m³[0;10m[30m[47m  [0;10;1;11m[37m[47mÀ[0;10;11m[30m[47mÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ[0;10m[30m[47m  [0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K
+    [0;10;1;11m[37m[47mÀ[0;10;11m[30m[47mÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ[0;10;1m[30m[40m  [36m[44m[K
+[6G[1K [30m[40m[70X[77G[36m[44m[K[13;9H[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m                    [13;39H[0;10;1m[34m[47m33[13;29H[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m          66%       [0;10m[39;49m[37m[40m[13;39H[0;10;7;1m[34m[47m99[13;49H                     [0;10m[39;49m[37m[40m[13;38H[0;10;7;1m[34m[47m132[13;70H [0;10;7;11m[30m[47m³[0;10;7m[30m[47m  [0;10;7;11m[30m[47m³[10m[0;10m[39;49m[37m[40m
+[5G[0;10;7;11m[30m[47m[0;10;7;1;11m[37m[47m³[0;10;7m[30m[47m  [0;10;7;1;11m[37m[47mÀ[0;10;7;11m[30m[47mÄÄÄÄÄÄÄÄÄÄÄ[10m[0;10m[39;49m[37m[40m[?25h[?0c[8d[0;10;1m[36m[44m[J[24;80H[0;10m[39;49m[37m[40m[?1000l[39;49m[K[24;1Htune2fs 1.43.3 (04-Sep-2016)
+Pass 1: Checking inodes, blocks, and sizes
+Pass 2: Checking directory structure
+Pass 3: Checking directory connectivity
+Pass 4: Checking reference counts
+Pass 5: Checking group summary information
+Android-x86: 11/524288 files (0.0% non-contiguous), 53920/2097136 blocks
+[1;24r[0;10m[4l[?7h[?1000h[39;49m[?25l[?1c[39;49m[37m[40m[H[J[17d[0;10;1m[36m[44m[J[H[K
+[K
+[K
+[K
+[K
+[K
+[K
+    [0;10;1;11m[37m[47mÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ[0;10;1m[34m[47m Installing Android-x86 to vda1 [0;10;1;11m[37m[47mÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ[0;10;11m[30m[47m¿[0;10;1m[36m[44m[K
+    [0;10;1;11m[37m[47m³[0;10m[30m[47m[68X[74G[0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K
+    [0;10;1;11m[37m[47m³[0;10m[30m[47m  Expect to write 931120 KB...[38X[74G[0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K
+    [0;10;1;11m[37m[47m³[0;10m[30m[47m[68X[74G[0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K
+    [0;10;1;11m[37m[47m³[0;10m[30m[47m  [0;10;1;11m[37m[47mÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ[0;10;11m[30m[47m¿[0;10m[30m[47m  [0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K
+    [0;10;1;11m[37m[47m³[0;10m[30m[47m  [0;10;1;11m[37m[47m³[0;10;1m[34m[47m[31X[13;40H0%[29X[13;71H[0;10;11m[30m[47m³[0;10m[30m[47m  [0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K
+    [0;10;1;11m[37m[47m³[0;10m[30m[47m  [0;10;1;11m[37m[47mÀ[0;10;11m[30m[47mÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ[0;10m[30m[47m  [0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K
+    [0;10;1;11m[37m[47mÀ[0;10;11m[30m[47mÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ[0;10;1m[30m[40m  [36m[44m[K
+[6G[1K [30m[40m[70X[77G[36m[44m[K[13;9H[0;10m[39;49m[37m[40m[13;40H[0;10;1m[34m[47m1[13;9H[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [13;40H[0;10;1m[34m[47m2[13;10H[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [13;40H[0;10;1m[34m[47m4[13;11H[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [13;40H[0;10;1m[34m[47m5[13;12H[0;10m[39;49m[37m[40m[13;40H[0;10;1m[34m[47m6[13;12H[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [13;40H[0;10;1m[34m[47m7[13;13H[0;10m[39;49m[37m[40m[13;40H[0;10;1m[34m[47m8[13;13H[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [13;40H[0;10;1m[34m[47m9[13;14H[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [13;39H[0;10;1m[34m[47m10[13;15H[0;10m[39;49m[37m[40m[13;40H[0;10;1m[34m[47m1[13;15H[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [13;40H[0;10;1m[34m[47m2[13;16H[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [13;40H[0;10;1m[34m[47m3[13;17H[0;10m[39;49m[37m[40m[13;40H[0;10;1m[34m[47m4[13;17H[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [13;40H[0;10;1m[34m[47m5[13;18H[0;10m[39;49m[37m[40m[13;40H[0;10;1m[34m[47m6[13;18H[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [13;40H[0;10;1m[34m[47m7[13;19H[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [13;40H[0;10;1m[34m[47m8[13;20H[0;10m[39;49m[37m[40m[13;40H[0;10;1m[34m[47m9[13;20H[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [13;39H[0;10;1m[34m[47m20[13;21H[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [13;40H[0;10;1m[34m[47m1[13;22H[0;10m[39;49m[37m[40m[13;40H[0;10;1m[34m[47m2[13;22H[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [13;40H[0;10;1m[34m[47m3[13;23H[0;10m[39;49m[37m[40m[13;40H[0;10;1m[34m[47m4[13;23H[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [13;40H[0;10;1m[34m[47m5[13;24H[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [13;40H[0;10;1m[34m[47m6[13;25H[0;10m[39;49m[37m[40m[13;40H[0;10;1m[34m[47m7[13;25H[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [13;40H[0;10;1m[34m[47m8[13;26H[0;10m[39;49m[37m[40m[13;40H[0;10;1m[34m[47m9[13;26H[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [13;39H[0;10;1m[34m[47m30[13;27H[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [13;40H[0;10;1m[34m[47m1[13;28H[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [13;40H[0;10;1m[34m[47m3[13;29H[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [13;40H[0;10;1m[34m[47m4[13;30H[0;10m[39;49m[37m[40m[13;40H[0;10;1m[34m[47m5[13;30H[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [13;40H[0;10;1m[34m[47m6[13;31H[0;10m[39;49m[37m[40m[13;40H[0;10;1m[34m[47m7[13;31H[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [13;40H[0;10;1m[34m[47m8[13;32H[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [40G[0;10;1m[34m[47m9[13;33H[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [0;10;1m[34m[47m     41[34G[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [0;10;1m[34m[47m    42[35G[0;10m[39;49m[37m[40m[40G[0;10;1m[34m[47m3[35G[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [0;10;1m[34m[47m   44[36G[0;10m[39;49m[37m[40m[40G[0;10;1m[34m[47m5[36G[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [0;10;1m[34m[47m  46[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [0;10;1m[34m[47m 47[0;10m[39;49m[37m[40m[40G[0;10;1m[34m[47m8[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m [0;10;1m[34m[47m49[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m5[0;10;1m[34m[47m0[0;10m[39;49m[37m[40m[0;10;1m[34m[47m1[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m2[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m3[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m4%[0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m5% [0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m6% [0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m7%  [0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m8%  [0;10m[39;49m[37m[40m[0;10;7;1m[34m[47m9%   [0;10m[39;49m[37m[40m[39G[0;10;7;1m[34m[47m60%    [0;10m[39;49m[37m[40m[40G[0;10;7;1m[34m[47m1[46G[0;10m[39;49m[37m[40m[40G[0;10;7;1m[34m[47m2%     [0;10m[39;49m[37m[40m[40G[0;10;7;1m[34m[47m3[47G [0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m4[48G[0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m5[48G [0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m6[13;49H[0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m7[13;49H [0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m8[13;50H [0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m9[13;51H[0;10m[39;49m[37m[40m[13;39H[0;10;7;1m[34m[47m70[13;51H [0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m1[13;52H [0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m2[13;53H[0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m3[13;53H [0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m4[13;54H[0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m5[13;54H [0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m6[13;55H [0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m7[13;56H[0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m8[13;56H [0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m9[13;57H[0;10m[39;49m[37m[40m[13;39H[0;10;7;1m[34m[47m80[13;57H [0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m1[13;58H [0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m2[13;59H[0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m3[13;59H [0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m4[13;60H [0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m6[13;61H [0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m7[13;62H[0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m8[13;62H [0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m9[13;63H [0;10m[39;49m[37m[40m[13;39H[0;10;7;1m[34m[47m91[13;64H [0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m2[13;65H [0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m4[13;66H [0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m5[13;67H[0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m6[13;67H [0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m7[13;68H [0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m8[13;69H[0;10m[39;49m[37m[40m[13;40H[0;10;7;1m[34m[47m9[13;69H [0;10m[39;49m[37m[40m[13;38H[0;10;7;1m[34m[47m1862240%[13;70H [0;10;7;11m[30m[47m³[0;10;7m[30m[47m  [0;10;7;11m[30m[47m³[10m[0;10m[39;49m[37m[40m
+[5G[0;10;7;11m[30m[47m[0;10;7;1;11m[37m[47m³[0;10;7m[30m[47m  [0;10;7;1;11m[37m[47mÀ[0;10;7;11m[30m[47mÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ[0;10;7m[30m[47m  [0;10;7;11m[30m[47m³[10m[0;10m[39;49m[37m[40m
+[5G[0;10;7;11m[30m[47m[0;10;7;1;11m[37m[47mÀ[0;10;7;11m[30m[47mÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ[10m[0;10m[39;49m[37m[40m[0;10;7;11m[30m[47m[10m[0;10m[39;49m[37m[40m[?25h[?0c[8d[0;10;1m[36m[44m[J[24;80H[0;10m[39;49m[37m[40m[?1000l[39;49m[K[24;1H[1;24r[0;10m[4l[?7h[?1000h[39;49m[39;49m[37m[40m[H[J[16d[0;10;1m[36m[44m[J[H[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[10;25H[1K [0;10;1;11m[37m[47mÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ[0;10;11m[30m[47m¿[0;10;1m[36m[44m[K[11;25H[1K [0;10;1;11m[37m[47m³[0;10m[30m[47m[25X[11;52H[0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K[12;25H[1K [0;10;1;11m[37m[47m³[0;10m[30m[47m  Syncing to disk...     [0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K[13;25H[1K [0;10;1;11m[37m[47m³[0;10m[30m[47m[25X[13;52H[0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K[14;25H[1K [0;10;1;11m[37m[47mÀ[0;10;11m[30m[47mÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ[0;10;1m[30m[40m  [36m[44m[K[15;27H[1K [30m[40m[27X[15;55H[36m[44m[K[12;47H[0;10m[39;49m[37m[40m[15;55H[?1000l[39;49m[24d[K[24;1H[1;24r[0;10m[4l[?7h[?1000h[39;49m[39;49m[37m[40m[H[J[19d[0;10;1m[36m[44m[J[H[K
+[K
+[K
+[K
+[K
+[K[7;13H[1K [0;10;1;11m[37m[47mÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄ[0;10;1m[34m[47m Congratulations! [0;10;1;11m[37m[47mÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ[0;10;11m[30m[47m¿[0;10;1m[36m[44m[K[8;13H[1K [0;10;1;11m[37m[47m³[0;10m[30m[47m[49X[8;64H[0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K[9;13H[1K [0;10;1;11m[37m[47m³[0;10m[30m[47m  Android-x86 is installed successfully.         [0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K[10;13H[1K [0;10;1;11m[37m[47m³[0;10m[30m[47m[49X[10;64H[0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K[11;13H[1K [0;10;1;11m[37m[47m³[0;10m[30m[47m [0;10;11m[30m[47mÚÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ[0;10;1;11m[37m[47m¿[0;10m[30m[47m [0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K[12;13H[1K [0;10;1;11m[37m[47m³[0;10m[30m[47m [0;10;11m[30m[47m³[0;10m[30m[47m[14X[12;31H[0;10;1m[31m[44mR[33m[44mun Android-x86[0;10m[30m[47m[16X[12;62H[0;10;1;11m[37m[47m³[0;10m[30m[47m [0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K[13;13H[1K [0;10;1;11m[37m[47m³[0;10m[30m[47m [0;10;11m[30m[47m³[0;10m[30m[47m[14X[13;31H[31m[47mR[0;10;1m[34m[47meboot[0;10m[30m[47m[25X[13;62H[0;10;1;11m[37m[47m³[0;10m[30m[47m [0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K[14;13H[1K [0;10;1;11m[37m[47m³[0;10m[30m[47m [0;10;11m[30m[47mÀ[0;10;1;11m[37m[47mÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ[0;10m[30m[47m [0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K[15;13H[1K [0;10;1;11m[37m[47mÃÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ[0;10;11m[30m[47m´[0;10;1m[30m[40m  [36m[44m[K[16;13H[1K [0;10;1;11m[37m[47m³[0;10m[30m[47m[49X[16;64H[0;10;11m[30m[47m³[0;10;1m[30m[40m  [36m[44m[K[17;13H[1K [0;10;1;11m[37m[47mÀ[0;10;11m[30m[47mÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÙ[0;10;1m[30m[40m  [36m[44m[K[18;15H[1K [30m[40m[51X[18;67H[36m[44m[K[14;63H[0;10m[39;49m[37m[40m[16;28H[0;10;1m[37m[44m<[33m[44m  [37m[44mO[33m[44mK  [37m[44m>[43G[0;10m[30m[47m<[31m[47mC[0;10;1m[30m[47mancel[0;10m[30m[47m>[16;31H[0;10m[39;49m[37m[40m[7d[0;10;1m[36m[44m[J[24;80H[0;10m[39;49m[37m[40m[?1000l[39;49m[K[24;1Hconsole:/ # 

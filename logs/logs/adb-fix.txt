@@ -1,0 +1,6 @@
+setprop service.adb.tcp.port 5555
+console:/ # stop adbd
+console:/ # start adbd
+console:/ # getprop service.adb.tcp.port
+5555
+console:/ # 

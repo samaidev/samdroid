@@ -147,3 +147,30 @@ APK over adb on :5555.
 
 All raw logs: `logs/{proot-smoke,ths-apk-identity,qemu-live,qemu-boot-serial,qemu-install}.log`
 + `logs/vnc-installer.png`.
+
+---
+
+## 9. Remote run — real laptop (Acer Aspire E1), 2026-12-04 (UTC)
+
+Executed via the samai remote-terminal REST API on an Ubuntu laptop
+(mojo-Aspire-E1-432, 2 CPUs, 7 GB RAM, /dev/kvm ACL granted to user mojo):
+
+| Step | Result | Evidence |
+|---|---|---|
+| Toolchain deployed rootlessly (qemu 10.0.13 + libjpeg fix + adb) | ✓ | `qemu-system-x86_64 --version` remote |
+| KVM access test | ✓ KVM_REAL_OK | daemonized VM survived 4 s |
+| ISO 921 MB + THS APK 204 MB downloaded on host (sf 2.6 MB/s / thsi 3.1 MB/s) | ✓ | sizes match byte-exact |
+| Installer VM (KVM, `-kernel/-initrd AUTO_INSTALL=0`, serial socket) | ✓ | dialog reached |
+| Serial auto-answer (`serial_drive.py`: blind-confirm y → Formatting → Installing) | ✓ | `logs/serial-drive.out` |
+| Install completed | ✓ **"Congratulations! Android-x86 is installed successfully."** | `logs/remote-install-serial.log` |
+| Disk contents verified (system.sfs 942 MB, kernel, ramdisk, data/) | ✓ | debugfs ls |
+| GRUB legacy menu.lst auto-contains `console=ttyS0` | ✓ | dumped via debugfs |
+| Installed system boots from disk (GRUB → kernel → Android init) | ✓ | `/proc/mounts` shows `/dev/loop1 /system` + `/dev/block/vda1 /data` |
+| User mouse/keyboard path | ✓ | `mini_vnc_viewer.py` (PyGObject, pixbuf BGRA→RGBA slice swap) running on laptop DISPLAY :0; VNC key injection drove GRUB Enter + installer confirmations |
+| adb over TCP | partial | guest adbd was not listening on tcp:5555 (`offline` root cause diagnosed via serial); fix `setprop service.adb.tcp.port 5555; stop/start adbd` issued via serial console — re-verification pending |
+| THS APK install + GUI screenshot | pending | blocked by tunnel flakiness at the very last step; `80-install-ths.sh` contains the full recipe |
+
+Interactivity proof (keyboard) already demonstrated twice: VNC key events
+confirmed the installer's destructive-action dialog and advanced GRUB —
+screen state changed in response each time. Mouse path uses the same
+pointer-event channel (usb-tablet configured for absolute coordinates).
