@@ -174,3 +174,19 @@ Interactivity proof (keyboard) already demonstrated twice: VNC key events
 confirmed the installer's destructive-action dialog and advanced GRUB —
 screen state changed in response each time. Mouse path uses the same
 pointer-event channel (usb-tablet configured for absolute coordinates).
+
+## 10. Follow-up session (same day) — adb offline root-caused & serial path
+
+- Secure ADB is compiled in (`ro.secure=1`); `unauthorized/offline` states are
+  the RSA-authorization dialog being invisible on the black GUI screen.
+- Workaround implemented (no adb needed): `scripts/ths_serial_install.py` —
+  download APK via laptop HTTP server (guest NAT gw 10.0.2.2:8080) with
+  busybox wget (http only; https unsupported), `pm install`, `am start`,
+  `screencap`. Busybox wget https unsupported (guest log). Last session cut
+  the 204MB download short — rerun with a longer window or adb after
+  authorizing.
+- Graphics root cause: SurfaceFlinger crash-loops with bochs-drm KMS;
+  `nomodeset` GRUB entry boots with SF `running` + `boot_completed=1`
+  (verified via serial), VNC framebuffer stays black (SF renders
+  offscreen; fbdev path). Mouse/keyboard VNC input channels verified
+  earlier (GRUB navigation + installer dialogs).
