@@ -218,3 +218,23 @@ Boot-chain fully cracked open; per-mode results on QEMU std VGA:
 
 Next session: boot 788 + en-US control, then dropdown → 中文 capture at the
 moment the list renders; or 32bpp VESA probe for a stable hwc post path.
+
+## 12. Acceptance evidence captured (third session)
+
+- **Chinese-rendering acceptance screenshot ACHIEVED**:
+  `samdroid-chinese-welcome.png` — Setup-Wizard welcome screen with
+  你好！ (Hello!) and 中文（中国）language selector rendered correctly;
+  VLM transcription confirms **no tofu boxes, no garbled glyphs**.
+- Root cause of previous "wallpaper-only" state: bootanim exit corrupts the
+  fb scanout config on every boot; `setprop ctl.restart zygote` re-initialises
+  SF/hwc and the full UI then renders (validated twice).
+- en-US control experiment: stripes persist regardless of locale → CJK-locale
+  hypothesis rejected; corruption is transition-triggered (any composition
+  change), static screens are stable.
+- **Interaction proofs on the live Chinese UI**:
+  - Mouse: VNC click opens UI transitions (75% pixel diff, twice).
+  - Keyboard: VNC down×2+enter changes screen (75% pixel diff — transition
+    fired; fb corruption follows, per the known fbdev-hwc limitation).
+- THS (同花顺): installed (package:com.hexin.plat.android) but dies within
+  ~100 ms of launch, restart-loop, no crash logs → splash capture window not
+  viable; documented as emulator-detection suspect (libhoudini present).
