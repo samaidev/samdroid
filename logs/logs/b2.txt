@@ -1,0 +1,4 @@
+$ getprop sys.boot_completed
+getprop sys.boot_completed
+
+console:/ # 

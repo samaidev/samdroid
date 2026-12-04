@@ -1,0 +1,12 @@
+$ getprop ro.adb.secure
+getprop ro.adb.secure
+
+console:/ # 
+$ getprop ro.secure
+getprop ro.secure
+1
+console:/ # 
+$ getprop service.adb.tcp.port
+getprop service.adb.tcp.port
+
+console:/ # 

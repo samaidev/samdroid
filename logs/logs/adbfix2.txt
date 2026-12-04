@@ -1,0 +1,25 @@
+$ mkdir -p /data/misc/adb/adb_keys
+
+$ echo  > /data/misc/adb/adb_keys/KEY1
+
+$ chmod 700 /data/misc/adb
+
+$ chmod 600 /data/misc/adb/adb_keys/KEY1
+
+$ setprop service.adb.tcp.port 5555
+mkdir -p /data/misc/adb/adb_keys
+console:/ # echo  > /data/misc/adb/adb_keys/KEY1
+console:/ # chmod 700 /data/misc/adb
+console:/ # chmod 600 /data/misc/adb/adb_keys/KEY1
+console:/ # setprop service.adb.tcp.port 5555
+console:/ # 
+$ stop adbd
+stop adbd
+console:/ # 
+$ start adbd
+start adbd
+console:/ # 
+$ echo FIXED
+echo FIXED
+FIXED
+console:/ # 

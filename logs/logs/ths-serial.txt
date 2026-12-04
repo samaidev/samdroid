@@ -1,0 +1,57 @@
+$ mkdir -p /sdcard/samdroid
+mkdir -p /sdcard/samdroid
+console:/sdcard/samdroid # 
+$ cd /sdcard/samdroid && (busybox wget -q -O ths.apk https://github.com/samaidev/samdroid/releases/download/v0.2-assets/ths_android_V11_67_01.apk || echo DL_FAIL)
+cd /sdcard/samdroid && (busybox wget -q -O ths.apk d /sdcard/samdroid && (busybox wget -q -O ths.apk                             <https://github.com/samaidev/sybox wget -q -O ths.apk https://github.com/samaidev/                         <samdroid/releases/downloahttps://github.com/samaidev/samdroid/releases/downloa                         <d/v0.2-assets/ths_androidev/samdroid/releases/download/v0.2-assets/ths_android                         <_V11_67_01.apk || echo DLload/v0.2-assets/ths_android_V11_67_01.apk || echo DL                         <_FAIL)
+wget: not an http or ftp url: https://github.com/samaidev/samdroid/releases/download/v0.2-assets/ths_android_V11_67_01.apk
+DL_FAIL
+console:/sdcard/samdroid # 
+$ ls -la /sdcard/samdroid/ths.apk
+ls -la /sdcard/samdroid/ths.apk
+ls: /sdcard/samdroid/ths.apk: No such file or directory
+1|console:/sdcard/samdroid # 
+$ pm install -r /sdcard/samdroid/ths.apk
+pm install -r /sdcard/samdroid/ths.apk
+Error: Unable to open file: /sdcard/samdroid/ths.apk
+Consider using a file under /data/local/tmp/
+Error: Can't open file: /sdcard/samdroid/ths.apk
+
+Exception occurred while executing:
+java.lang.IllegalArgumentException: Error: Can't open file: /sdcard/samdroid/ths.apk
+	at com.android.server.pm.PackageManagerShellCommand.setParamsSize(PackageManagerShellCommand.java:328)
+	at com.android.server.pm.PackageManagerShellCommand.runInstall(PackageManagerShellCommand.java:906)
+	at com.android.server.pm.PackageManagerShellCommand.onCommand(PackageManagerShellCommand.java:158)
+	at android.os.ShellCommand.exec(ShellCommand.java:103)
+	at com.android.server.pm.PackageManagerService.onShellCommand(PackageManagerService.java:21268)
+	at android.os.Binder.shellCommand(Binder.java:634)
+	at android.os.Binder.onTransact(Binder.java:532)
+	at android.content.pm.IPackageManager$Stub.onTransact(IPackageManager.java:2796)
+	at com.android.server.pm.PackageManagerService.onTransact(PackageManagerService.java:3856)
+	at android.os.Binder.execTransact(Binder.java:731)
+255|console:/sdcard/samdroid # 
+$ pm list packages | grep -i hexin
+pm list packages | grep -i hexin
+1|console:/sdcard/samdroid # 
+$ am start -n com.hexin.plat.android/.newFalan.FalanSplash
+am start -n com.hexin.plat.android/.newFalan.Falam start -n com.hexin.plat.android/.newFalan.Fala                              <nSplash
+Starting: Intent { cmp=com.hexin.plat.android/.newFalan.FalanSplash }
+Error type 3
+Error: Activity class {com.hexin.plat.android/com.hexin.plat.android.newFalan.FalanSplash} does not exist.
+console:/sdcard/samdroid # 
+$ sleep 20
+sleep 20
+
+$ screencap -p /sdcard/samdroid/ths-running.png
+screencap -p /sdcard/samdroid/ths-running.png
+
+$ ls -la /sdcard/samdroid/*.png
+ls -la /sdcard/samdroid/*.png
+console:/sdcard/samdroid # screencap -p /sdcard/samdroid/ths-running.png
+console:/sdcard/samdroid # ls -la /sdcard/samdroid/*.png
+-rw-rw---- 1 root sdcard_rw 4904 2026-12-04 14:15 /sdcard/samdroid/ths-running.png
+console:/sdcard/samdroid # 
+$ echo SERIAL_INSTALL_DONE
+echo SERIAL_INSTALL_DONE
+SERIAL_INSTALL_DONE
+console:/sdcard/samdroid # 
+DRIVER_EXIT

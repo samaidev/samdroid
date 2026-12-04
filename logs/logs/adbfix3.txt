@@ -1,0 +1,25 @@
+$ mkdir -p /data/misc/adb/adb_keys
+
+$ echo "user@samdroid c3NoLXJzYSBBQUFBQjNOemFDMXljMkVBQUFBREFRQUJBQUFCQVFDa0xMckZqSEwraTN2SVFZYzcwcmxlY1dWWmtZOWNBSFlGKzVWOURmK3VUVEQzcU5pSXRDWm1HUjFTLzhQMVBoNWYxZlkvaTFXbXc5ODVYcU9hUEFXQUJ4WklTQWx3cVVpY2pRTkhEc3FxZUtDNGFoOTRYdGsvZUQrc0tWdXdPYkRhemNaVFdVR01iTnRkcm5VclNiR1JVOE1DOE10MTZRVFdpQ21sU09HSDdUd3lWdXBPemxGYWlwQVlVQkZZb2c2OFcwZXNBTHUrRXV2VkFnL0VhWll4SnpjMy93OGR1NElUTDVqTWp2OUErbVpxemRmalpFa2VySnBCUGVsOGJWdERMUG1CTzk3eXpuSDVaZEwrRDY0UTVZSVdrMU1oUmZEdFk2VjMzWUxyWWdzZWRrc053NEZSbW93Zlkxbk5uV3A1SGxtekEzZmRZd1JyYTZvOHhkOTc=" > /data/misc/adb/adb_keys/K1
+
+$ chmod 700 /data/misc/adb; chmod 600 /data/misc/adb/adb_keys/K1
+
+$ setprop ctl.stop adbd
+mkdir -p /data/misc/adb/adb_keys
+console:/ # echo "user@samdroid c3NoLXJzYSBBQUFBQjNOemFDMXljMkVBQUFBREFRQUJBQUmdroid c3NoLXJzYSBBQUFBQjNOemFDMXljMkVBQUFBREFRQUJBQU                         <FCQVFDa0xMckZqSEwraTN2SVFNOemFDMXljMkVBQUFBREFRQUJBQUFCQVFDa0xMckZqSEwraTN2SVF                         <ZYzcwcmxlY1dWWmtZOWNBSFlGBQUFCQVFDa0xMckZqSEwraTN2SVFZYzcwcmxlY1dWWmtZOWNBSFlG                         <KzVWOURmK3VUVEQzcU5pSXRDWSVFZYzcwcmxlY1dWWmtZOWNBSFlGKzVWOURmK3VUVEQzcU5pSXRDW                         <m1HUjFTLzhQMVBoNWYxZlkvaTFlGKzVWOURmK3VUVEQzcU5pSXRDWm1HUjFTLzhQMVBoNWYxZlkvaT                         <FXbXc5ODVYcU9hUEFXQUJ4WklRDWm1HUjFTLzhQMVBoNWYxZlkvaTFXbXc5ODVYcU9hUEFXQUJ4Wkl                         <TQWx3cVVpY2pRTkhEc3FxZUtDvaTFXbXc5ODVYcU9hUEFXQUJ4WklTQWx3cVVpY2pRTkhEc3FxZUtD                         <NGFoOTRYdGsvZUQrc0tWdXdPYWklTQWx3cVVpY2pRTkhEc3FxZUtDNGFoOTRYdGsvZUQrc0tWdXdPY                         <kRhemNaVFdVR01iTnRkcm5VclUtDNGFoOTRYdGsvZUQrc0tWdXdPYkRhemNaVFdVR01iTnRkcm5Vcl                         <NiR1JVOE1DOE10MTZRVFdpQ21dPYkRhemNaVFdVR01iTnRkcm5VclNiR1JVOE1DOE10MTZRVFdpQ21                         <sU09HSDdUd3lWdXBPemxGYWlwVclNiR1JVOE1DOE10MTZRVFdpQ21sU09HSDdUd3lWdXBPemxGYWlw                         <QVlVQkZZb2c2OFcwZXNBTHUrRQ21sU09HSDdUd3lWdXBPemxGYWlwQVlVQkZZb2c2OFcwZXNBTHUrR                         <XV2VkFnL0VhWll4SnpjMy93OGWlwQVlVQkZZb2c2OFcwZXNBTHUrRXV2VkFnL0VhWll4SnpjMy93OG                         <R1NElUTDVqTWp2OUErbVpxemRUrRXV2VkFnL0VhWll4SnpjMy93OGR1NElUTDVqTWp2OUErbVpxemR                         <malpFa2VySnBCUGVsOGJWdERM3OGR1NElUTDVqTWp2OUErbVpxemRmalpFa2VySnBCUGVsOGJWdERM                         <UG1CTzk3eXpuSDVaZEwrRDY0UemRmalpFa2VySnBCUGVsOGJWdERMUG1CTzk3eXpuSDVaZEwrRDY0U                         <TVZSVdrMU1oUmZEdFk2VjMzWUERMUG1CTzk3eXpuSDVaZEwrRDY0UTVZSVdrMU1oUmZEdFk2VjMzWU                         <xyWWdzZWRrc053NEZSbW93ZlkY0UTVZSVdrMU1oUmZEdFk2VjMzWUxyWWdzZWRrc053NEZSbW93Zlk                         <xbk5uV3A1SGxtekEzZmRZd1JyzWUxyWWdzZWRrc053NEZSbW93Zlkxbk5uV3A1SGxtekEzZmRZd1Jy                         <YTZvOHhkOTc=" > /data/misZlkxbk5uV3A1SGxtekEzZmRZd1JyYTZvOHhkOTc=" > /data/mis                         <c/adb/adb_keys/K1
+console:/ # chmod 700 /data/misc/adb; chmod 600 /data/misc/adb/adb_keys/K1
+console:/ # setprop ctl.stop adbd
+console:/ # 
+$ setprop service.adb.tcp.port 5555
+setprop service.adb.tcp.port 5555
+console:/ # 
+$ setprop ctl.start adbd
+setprop ctl.start adbd
+console:/ # 
+$ sleep 2
+sleep 2
+console:/ # 
+$ netstat -tln | grep 5555
+netstat -tln | grep 5555
+tcp6       0      0 :::5555                 :::*                    LISTEN     
+console:/ # 

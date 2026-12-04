@@ -1,0 +1,11 @@
+$ getprop sys.boot_completed
+
+$ dmesg | grep -i virtio_gpu | head -3
+getprop sys.boot_completed
+
+console:/ # dmesg | grep -i virtio_gpu | head -3
+console:/ # 
+$ getprop init.svc.surfaceflinger
+getprop init.svc.surfaceflinger
+restarting
+console:/ # 
