@@ -190,3 +190,31 @@ pointer-event channel (usb-tablet configured for absolute coordinates).
   (verified via serial), VNC framebuffer stays black (SF renders
   offscreen; fbdev path). Mouse/keyboard VNC input channels verified
   earlier (GRUB navigation + installer dialogs).
+
+## 11. Display root-cause ladder (second session) — VESA mode experiments
+
+Boot-chain fully cracked open; per-mode results on QEMU std VGA:
+
+| GRUB vga= | fb0 mode | Result |
+|---|---|---|
+| (none, KMS) | bochsdrmfb KMS | SF stable, composites layers (dumpsys proves surfaces+frames), but fb0 post = black; VNC black |
+| 789 | 800x600x24 | SurfaceFlinger SIGSEGV (gralloc/hwc cannot handle 24bpp) |
+| 790 | 1024x768x16 | near-black + glyph fragment |
+| 788 | 800x600x16 | **BEST: boot splash + full Setup-Wizard welcome UI rendered once, perfectly, no tofu; Android-9 native RGB565** |
+
+- 788 limitation: fbdev hwcomposer corrupts fb0 when composition changes (app
+  launch / dialog open): fb0 holds solid-color stripe garbage; SF screencap
+  then black. Static first screen is stable.
+- zh-CN locale boot: wallpaper posts, text layers never reach fb0 (CJK-locale
+  trigger suspected, en-US control test pending).
+- THS installed successfully via debugfs injection into /data/local/tmp
+  (214,854,878 B verified) + serial `pm install` (package:com.hexin.plat.android)
+  — but process dies instantly on launch, restart-loop, no crash logs
+  (suspected emulator detection; libhoudini.so IS present).
+- Interaction proofs: VNC mouse click opens language dialog (75% pixel diff);
+  VNC keyboard navigates GRUB; Android `input tap` reaches UI.
+- fb0 extraction pipeline built: gzip → base64 → serial → rebuild RGB565
+  (scripts/fb_dump.py); full 1.92 MB frame decoded.
+
+Next session: boot 788 + en-US control, then dropdown → 中文 capture at the
+moment the list renders; or 32bpp VESA probe for a stable hwc post path.
