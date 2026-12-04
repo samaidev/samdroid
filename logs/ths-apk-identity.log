@@ -1,0 +1,10 @@
+### THS APK identity — 2026-12-04 09:27:26Z
+source: https://sp.thsi.cn/staticS3/mobileweb-upload-static-server.file/app_6/downloadcenter/ths_android_V11_67_01.apk
+size: 214854878 bytes
+magic: 504b0304
+manifest size: 169952 bytes
+dex count: 12
+package strings (from classes.dex):
+      1 com.hexin.plat.android.jiagu
+      1 com.hexin.plat.android
+      1 com.hexin.android.biz

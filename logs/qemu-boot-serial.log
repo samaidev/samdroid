@@ -1,0 +1,69 @@
+[    1.993865] init: Init cannot set 'ro.boot.hardware' to 'android_x86_64': SELinux permission check failed
+[    2.007405] init: Init cannot set 'ro.serialno' to '': Property type check failed, value doesn't match expected type '(null)'
+[    2.011331] init: Init cannot set 'ro.bootmode' to 'unknown': SELinux permission check failed
+[    2.012192] init: Init cannot set 'ro.baseband' to 'unknown': SELinux permission check failed
+[    2.012766] init: Init cannot set 'ro.bootloader' to 'unknown': SELinux permission check failed
+[    2.013522] init: Init cannot set 'ro.hardware' to 'android_x86_64': SELinux permission check failed
+[    2.014274] init: Init cannot set 'ro.revision' to '0': SELinux permission check failed
+[    2.014742] init: Init cannot set 'ro.boottime.init' to '1720': SELinux permission check failed
+[    2.175586] ueventd: Unable to read config file '/vendor/ueventd.rc': open() failed: No such file or directory
+[    2.175911] ueventd: Unable to read config file '/odm/ueventd.rc': open() failed: No such file or directory
+[    2.177205] ueventd: Unable to read config file '/ueventd..rc': open() failed: No such file or directory
+[    7.234426] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[    7.335565] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[    7.437565] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[    7.538754] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[    7.640294] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   12.279800] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   12.380763] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   12.481814] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   12.582813] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   12.683687] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   17.318604] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   17.419556] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   17.520543] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   17.621486] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   17.722480] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   22.355438] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   22.456493] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   22.557702] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   22.665617] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   22.767268] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   27.398723] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   27.499627] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   27.600400] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   27.701331] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   27.802245] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   32.460889] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   32.561854] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   32.663260] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   32.764175] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   32.864858] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   37.492458] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   37.593811] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   37.694737] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   37.795815] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   37.896858] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   42.528244] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   42.629777] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   42.730778] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   42.831790] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   42.932917] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   47.563924] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   47.664816] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   47.766265] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   47.867358] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   47.968347] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   52.600516] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   52.701430] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   52.802576] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   52.903552] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   53.004572] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   57.636528] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   57.737357] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   57.838278] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   57.939274] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   58.040294] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   62.159162] init: Timed out waiting for /dev/.coldboot_done
+[   62.160377] init: Init cannot set 'persist.sys.boot.reason' to 'reboot': SELinux permission check failed
+[   62.274162] reboot: Restarting system with command 'bootloader'

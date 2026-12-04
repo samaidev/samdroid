@@ -1,0 +1,9 @@
+.cache/
+.tmp-debs/
+*.iso
+*.img
+*.apk
+*.deb
+__pycache__/
+*.pyc
+core

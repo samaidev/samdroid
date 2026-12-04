@@ -1,0 +1,16 @@
+### samdroid proot smoke — 2026-12-04 09:27:26Z
+### host: Linux 5.10.134-013.15.kangaroo.al8.x86_64 (x86_64)
+### proot: |   __/     /  _  \/  _  \    _|
+### rootfs: Android-x86 9.0-r2 system tree (user-space extracted)
+
+ENV: PROOT_NO_PROCESS_VM=1 PROOT_NO_SECCOMP=1 PROOT_FORCE_KOMPAT=1
+BIND: /proc /dev /sys
+
+--- T1: bionic sh + build.prop ---
+ANDROID_SH_OK
+
+--- T2: toybox echo ---
+TOYBOX_OK
+
+--- T3: THS APK present in rootfs /data/local/tmp ---
+-rw-r--r-- 1 z z 214854878 Dec  4 08:43 /home/z/my-project/samdroid/samdroid/.cache/rootfs/data/local/tmp/ths.apk

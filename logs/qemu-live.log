@@ -1,0 +1,495 @@
+[    0.000000] Linux version 4.19.110-android-x86_64-g066cc1d (lh@android-x86) (gcc version 4.6 20120106 (prerelease) (GCC)) #1 SMP PREEMPT Wed Mar 25 11:32:46 CST 2020
+[    0.000000] Command line: console=ttyS0 root=/dev/ram0 androidboot.hardware=android_x86_64
+[    0.000000] KERNEL supported cpus:
+[    0.000000]   Intel GenuineIntel
+[    0.000000]   AMD AuthenticAMD
+[    0.000000]   Centaur CentaurHauls
+[    0.000000] x86/fpu: x87 FPU will use FXSAVE
+[    0.000000] BIOS-provided physical RAM map:
+[    0.000000] BIOS-e820: [mem 0x0000000000000000-0x000000000009fbff] usable
+[    0.000000] BIOS-e820: [mem 0x000000000009fc00-0x000000000009ffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000000f0000-0x00000000000fffff] reserved
+[    0.000000] BIOS-e820: [mem 0x0000000000100000-0x000000007ffdffff] usable
+[    0.000000] BIOS-e820: [mem 0x000000007ffe0000-0x000000007fffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000fffc0000-0x00000000ffffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x000000fd00000000-0x000000ffffffffff] reserved
+[    0.000000] NX (Execute Disable) protection: active
+[    0.000000] SMBIOS 2.8 present.
+[    0.000000] DMI: QEMU Standard PC (i440FX + PIIX, 1996), BIOS 1.16.3-debian-1.16.3-2 04/01/2014
+[    0.000000] tsc: Fast TSC calibration using PIT
+[    0.000000] tsc: Detected 3199.992 MHz processor
+[    0.019079] last_pfn = 0x7ffe0 max_arch_pfn = 0x400000000
+[    0.020965] x86/PAT: Configuration [0-7]: WB  WC  UC- UC  WB  WP  UC- WT  
+[    0.035065] found SMP MP-table at [mem 0x000f5480-0x000f548f]
+[    0.042148] RAMDISK: [mem 0x7fe0c000-0x7ffdffff]
+[    0.042959] ACPI: Early table checksum verification disabled
+[    0.044188] ACPI: RSDP 0x00000000000F52B0 000014 (v00 BOCHS )
+[    0.044461] ACPI: RSDT 0x000000007FFE2390 000034 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.045256] ACPI: FACP 0x000000007FFE223C 000074 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.045981] ACPI: DSDT 0x000000007FFE0040 0021FC (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.046079] ACPI: FACS 0x000000007FFE0000 000040
+[    0.046147] ACPI: APIC 0x000000007FFE22B0 000080 (v03 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.046176] ACPI: HPET 0x000000007FFE2330 000038 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.046198] ACPI: WAET 0x000000007FFE2368 000028 (v01 BOCHS  BXPC     00000001 BXPC 00000001)
+[    0.051358] Zone ranges:
+[    0.051465]   DMA      [mem 0x0000000000001000-0x0000000000ffffff]
+[    0.051536]   DMA32    [mem 0x0000000001000000-0x000000007ffdffff]
+[    0.051549]   Normal   empty
+[    0.051573] Movable zone start for each node
+[    0.051613] Early memory node ranges
+[    0.051655]   node   0: [mem 0x0000000000001000-0x000000000009efff]
+[    0.051665]   node   0: [mem 0x0000000000100000-0x000000007ffdffff]
+[    0.052383] Zeroed struct page in unavailable ranges: 130 pages
+[    0.052615] Initmem setup node 0 [mem 0x0000000000001000-0x000000007ffdffff]
+[    0.152432] ACPI: PM-Timer IO Port: 0x608
+[    0.153085] ACPI: LAPIC_NMI (acpi_id[0xff] dfl dfl lint[0x1])
+[    0.153660] IOAPIC[0]: apic_id 0, version 32, address 0xfec00000, GSI 0-23
+[    0.153806] ACPI: INT_SRC_OVR (bus 0 bus_irq 0 global_irq 2 dfl dfl)
+[    0.154161] ACPI: INT_SRC_OVR (bus 0 bus_irq 5 global_irq 5 high level)
+[    0.154211] ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 high level)
+[    0.154336] ACPI: INT_SRC_OVR (bus 0 bus_irq 10 global_irq 10 high level)
+[    0.154348] ACPI: INT_SRC_OVR (bus 0 bus_irq 11 global_irq 11 high level)
+[    0.154632] Using ACPI (MADT) for SMP configuration information
+[    0.154698] ACPI: HPET id: 0x8086a201 base: 0xfed00000
+[    0.155301] smpboot: Allowing 2 CPUs, 0 hotplug CPUs
+[    0.156231] [mem 0x80000000-0xfffbffff] available for PCI devices
+[    0.156287] Booting paravirtualized kernel on bare hardware
+[    0.156742] clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1910969940391419 ns
+[    0.157254] setup_percpu: NR_CPUS:8 nr_cpumask_bits:8 nr_cpu_ids:2 nr_node_ids:1
+[    0.173434] percpu: Embedded 43 pages/cpu s138648 r8192 d29288 u1048576
+[    0.176321] Built 1 zonelists, mobility grouping on.  Total pages: 515945
+[    0.176638] Kernel command line: console=ttyS0 root=/dev/ram0 androidboot.hardware=android_x86_64
+[    0.191058] Dentry cache hash table entries: 262144 (order: 9, 2097152 bytes)
+[    0.197897] Inode-cache hash table entries: 131072 (order: 8, 1048576 bytes)
+[    0.200083] mem auto-init: stack:off, heap alloc:off, heap free:off
+[    0.215764] Memory: 2033840K/2096632K available (12319K kernel code, 1182K rwdata, 3684K rodata, 1492K init, 1336K bss, 62792K reserved, 0K cma-reserved)
+[    0.222224] ftrace: allocating 37405 entries in 147 pages
+[    0.308496] rcu: Preemptible hierarchical RCU implementation.
+[    0.308686] rcu: 	RCU restricting CPUs from NR_CPUS=8 to nr_cpu_ids=2.
+[    0.308794] 	Tasks RCU enabled.
+[    0.308845] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=2
+[    0.311236] NR_IRQS: 4352, nr_irqs: 440, preallocated irqs: 16
+[    0.319571] random: random: get_random_bytes called from start_kernel+0x369/0x57e with crng_init=0
+[    0.330618] Console: colour VGA+ 80x25
+[    0.337665] console [ttyS0] enabled
+[    0.338137] ACPI: Core revision 20181003
+[    0.344932] clocksource: hpet: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604467 ns
+[    0.351171] APIC: Switch to symmetric I/O mode setup
+[    0.356598] ..TIMER: vector=0x30 apic1=0 pin1=2 apic2=-1 pin2=-1
+[    0.361783] tsc: Marking TSC unstable due to TSCs unsynchronized
+[    0.362169] Calibrating delay loop (skipped), value calculated using timer frequency.. 6399.98 BogoMIPS (lpj=3199992)
+[    0.363096] pid_max: default: 32768 minimum: 301
+[    0.364102] Security Framework initialized
+[    0.364357] SELinux:  Initializing.
+[    0.365499] Mount-cache hash table entries: 4096 (order: 3, 32768 bytes)
+[    0.365735] Mountpoint-cache hash table entries: 4096 (order: 3, 32768 bytes)
+[    0.385626] process: using AMD E400 aware idle routine
+[    0.385915] Last level iTLB entries: 4KB 512, 2MB 255, 4MB 127
+[    0.386024] Last level dTLB entries: 4KB 512, 2MB 255, 4MB 127, 1GB 0
+[    0.386293] Spectre V1 : Mitigation: usercopy/swapgs barriers and __user pointer sanitization
+[    0.386641] Spectre V2 : Spectre mitigation: kernel not compiled with retpoline; no mitigation available!
+[    0.390854] Freeing SMP alternatives memory: 28K
+[    0.519855] smpboot: CPU0: AMD QEMU Virtual CPU version 2.5+ (family: 0xf, model: 0x6b, stepping: 0x1)
+[    0.533102] Performance Events: PMU not available due to virtualization, using software events only.
+[    0.537301] rcu: Hierarchical SRCU implementation.
+[    0.544608] NMI watchdog: Perf NMI watchdog permanently disabled
+[    0.549116] smp: Bringing up secondary CPUs ...
+[    0.559385] x86: Booting SMP configuration:
+[    0.559533] .... node  #0, CPUs:      #1
+[    0.625760] smp: Brought up 1 node, 2 CPUs
+[    0.626175] smpboot: Max logical packages: 1
+[    0.626315] smpboot: Total of 2 processors activated (12804.93 BogoMIPS)
+[    0.631806] CPU1: update max cpu_capacity 1024
+[    0.633548] CPU1: update max cpu_capacity 1024
+[    0.646089] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1911260446275000 ns
+[    0.646420] futex hash table entries: 512 (order: 3, 32768 bytes)
+[    0.648905] pinctrl core: initialized pinctrl subsystem
+[    0.665224] RTC time:  9:25:42, date: 12/04/26
+[    0.671918] NET: Registered protocol family 16
+[    0.674518] schedtune: configured to support 6 boost groups
+[    0.675303] audit: initializing netlink subsys (disabled)
+[    0.681154] audit: type=2000 audit(1796376341.328:1): state=initialized audit_enabled=0 res=1
+[    0.683060] cpuidle: using governor ladder
+[    0.683451] cpuidle: using governor menu
+[    0.684798] ACPI: bus type PCI registered
+[    0.685562] acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5
+[    0.689240] PCI: Using configuration type 1 for base access
+[    0.691888] mtrr: your CPUs had inconsistent fixed MTRR settings
+[    0.692090] mtrr: your CPUs had inconsistent variable MTRR settings
+[    0.692183] mtrr: your CPUs had inconsistent MTRRdefType settings
+[    0.692248] mtrr: probably your BIOS does not setup all CPUs.
+[    0.692309] mtrr: corrected configuration.
+[    0.744159] cryptd: max_cpu_qlen set to 1000
+[    0.747670] ACPI: Added _OSI(Module Device)
+[    0.747774] ACPI: Added _OSI(Processor Device)
+[    0.747825] ACPI: Added _OSI(3.0 _SCP Extensions)
+[    0.747874] ACPI: Added _OSI(Processor Aggregator Device)
+[    0.748124] ACPI: Added _OSI(Linux-Dell-Video)
+[    0.748180] ACPI: Added _OSI(Linux-Lenovo-NV-HDMI-Audio)
+[    0.767639] ACPI: 1 ACPI AML tables successfully acquired and loaded
+[    0.784988] ACPI: Interpreter enabled
+[    0.786025] ACPI: (supports S0 S3 S5)
+[    0.786128] ACPI: Using IOAPIC for interrupt routing
+[    0.787002] PCI: Using host bridge windows from ACPI; if necessary, use "pci=nocrs" and report a bug
+[    0.788652] ACPI: Enabled 2 GPEs in block 00 to 0F
+[    0.826808] ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00-ff])
+[    0.827999] acpi PNP0A03:00: _OSC: OS supports [ASPM ClockPM Segments MSI]
+[    0.830564] acpi PNP0A03:00: _OSC failed (AE_NOT_FOUND); disabling ASPM
+[    0.832218] acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended PCI configuration space under this bridge.
+[    0.837191] acpiphp: Slot [3] registered
+[    0.838000] acpiphp: Slot [4] registered
+[    0.838314] acpiphp: Slot [5] registered
+[    0.838488] acpiphp: Slot [6] registered
+[    0.838660] acpiphp: Slot [7] registered
+[    0.838930] acpiphp: Slot [8] registered
+[    0.839109] acpiphp: Slot [9] registered
+[    0.839247] acpiphp: Slot [10] registered
+[    0.839432] acpiphp: Slot [11] registered
+[    0.839728] acpiphp: Slot [12] registered
+[    0.840000] acpiphp: Slot [13] registered
+[    0.840212] acpiphp: Slot [14] registered
+[    0.840354] acpiphp: Slot [15] registered
+[    0.840487] acpiphp: Slot [16] registered
+[    0.840671] acpiphp: Slot [17] registered
+[    0.840923] acpiphp: Slot [18] registered
+[    0.841108] acpiphp: Slot [19] registered
+[    0.841277] acpiphp: Slot [20] registered
+[    0.841277] acpiphp: Slot [21] registered
+[    0.841534] acpiphp: Slot [22] registered
+[    0.842188] acpiphp: Slot [23] registered
+[    0.842463] acpiphp: Slot [24] registered
+[    0.842746] acpiphp: Slot [25] registered
+[    0.843000] acpiphp: Slot [26] registered
+[    0.843184] acpiphp: Slot [27] registered
+[    0.843297] acpiphp: Slot [28] registered
+[    0.843468] acpiphp: Slot [29] registered
+[    0.845324] acpiphp: Slot [30] registered
+[    0.845637] acpiphp: Slot [31] registered
+[    0.846177] PCI host bridge to bus 0000:00
+[    0.846418] pci_bus 0000:00: root bus resource [io  0x0000-0x0cf7 window]
+[    0.846521] pci_bus 0000:00: root bus resource [io  0x0d00-0xffff window]
+[    0.846608] pci_bus 0000:00: root bus resource [mem 0x000a0000-0x000bffff window]
+[    0.846685] pci_bus 0000:00: root bus resource [mem 0x80000000-0xfebfffff window]
+[    0.846863] pci_bus 0000:00: root bus resource [mem 0x100000000-0x17fffffff window]
+[    0.847247] pci_bus 0000:00: root bus resource [bus 00-ff]
+[    0.859411] pci 0000:00:01.1: legacy IDE quirk: reg 0x10: [io  0x01f0-0x01f7]
+[    0.859582] pci 0000:00:01.1: legacy IDE quirk: reg 0x14: [io  0x03f6]
+[    0.859688] pci 0000:00:01.1: legacy IDE quirk: reg 0x18: [io  0x0170-0x0177]
+[    0.859816] pci 0000:00:01.1: legacy IDE quirk: reg 0x1c: [io  0x0376]
+[    0.861914] pci 0000:00:01.3: quirk: [io  0x0600-0x063f] claimed by PIIX4 ACPI
+[    0.862108] pci 0000:00:01.3: quirk: [io  0x0700-0x070f] claimed by PIIX4 SMB
+[    0.884470] ACPI: PCI Interrupt Link [LNKA] (IRQs 5 *10 11)
+[    0.885411] ACPI: PCI Interrupt Link [LNKB] (IRQs 5 *10 11)
+[    0.885852] ACPI: PCI Interrupt Link [LNKC] (IRQs 5 10 *11)
+[    0.886378] ACPI: PCI Interrupt Link [LNKD] (IRQs 5 10 *11)
+[    0.886613] ACPI: PCI Interrupt Link [LNKS] (IRQs *9)
+[    0.892614] pci 0000:00:02.0: vgaarb: setting as boot VGA device
+[    0.892826] pci 0000:00:02.0: vgaarb: VGA device added: decodes=io+mem,owns=io+mem,locks=none
+[    0.893084] pci 0000:00:02.0: vgaarb: bridge control possible
+[    0.893269] vgaarb: loaded
+[    0.895221] SCSI subsystem initialized
+[    0.896693] ACPI: bus type USB registered
+[    0.897343] usbcore: registered new interface driver usbfs
+[    0.897784] usbcore: registered new interface driver hub
+[    0.898228] usbcore: registered new device driver usb
+[    0.898750] media: Linux media interface: v0.10
+[    0.898907] videodev: Linux video capture interface: v2.00
+[    0.899582] pps_core: LinuxPPS API ver. 1 registered
+[    0.899658] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    0.899831] PTP clock support registered
+[    0.903071] PCI: Using ACPI for IRQ routing
+[    0.914557] HPET: 3 timers in total, 0 timers will be used for per-cpu timer
+[    0.915314] hpet0: at MMIO 0xfed00000, IRQs 2, 8, 0
+[    0.915471] hpet0: 3 comparators, 64-bit 100.000000 MHz counter
+[    0.920540] clocksource: Switched to clocksource hpet
+[    1.004257] VFS: Disk quotas dquot_6.6.0
+[    1.004608] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    1.007863] pnp: PnP ACPI init
+[    1.013908] pnp: PnP ACPI: found 6 devices
+[    1.035172] clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns
+[    1.037353] NET: Registered protocol family 2
+[    1.045511] tcp_listen_portaddr_hash hash table entries: 1024 (order: 2, 16384 bytes)
+[    1.045807] TCP established hash table entries: 16384 (order: 5, 131072 bytes)
+[    1.046356] TCP bind hash table entries: 16384 (order: 6, 262144 bytes)
+[    1.046940] TCP: Hash tables configured (established 16384 bind 16384)
+[    1.048885] UDP hash table entries: 1024 (order: 3, 32768 bytes)
+[    1.049377] UDP-Lite hash table entries: 1024 (order: 3, 32768 bytes)
+[    1.050839] NET: Registered protocol family 1
+[    1.051419] pci 0000:00:01.0: PIIX3: Enabling Passive Release
+[    1.051613] pci 0000:00:00.0: Limiting direct PCI/PCI transfers
+[    1.051745] pci 0000:00:01.0: Activating ISA DMA hang workarounds
+[    1.052191] pci 0000:00:02.0: Video device with shadowed ROM at [mem 0x000c0000-0x000dffff]
+[    1.059713] Trying to unpack rootfs image as initramfs...
+[    1.172811] Freeing initrd memory: 1872K
+[    1.183708] Initialise system trusted keyrings
+[    1.185824] workingset: timestamp_bits=45 max_order=19 bucket_order=0
+[    1.189225] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+[    1.189752] fuse init (API version 7.27)
+[    1.210637] NET: Registered protocol family 38
+[    1.211156] Key type asymmetric registered
+[    1.211325] Asymmetric key parser 'x509' registered
+[    1.211610] io scheduler noop registered
+[    1.211715] io scheduler deadline registered
+[    1.211910] io scheduler cfq registered (default)
+[    1.212003] io scheduler mq-deadline registered
+[    1.212280] io scheduler kyber registered
+[    1.217797] input: Power Button as /devices/LNXSYSTM:00/LNXPWRBN:00/input/input0
+[    1.222462] ACPI: Power Button [PWRF]
+[    1.228977] Serial: 8250/16550 driver, 4 ports, IRQ sharing enabled
+[    1.253472] 00:04: ttyS0 at I/O 0x3f8 (irq = 4, base_baud = 115200) is a 16550A
+[    1.260939] Linux agpgart interface v0.103
+[    1.296529] brd: module loaded
+[    1.317267] loop: module loaded
+[    1.318358] VMware PVSCSI driver - version 1.0.7.0-k
+[    1.318655] hv_vmbus: registering driver hv_storvsc
+[    1.337850] scsi host0: ata_piix
+[    1.342729] scsi host1: ata_piix
+[    1.343917] ata1: PATA max MWDMA2 cmd 0x1f0 ctl 0x3f6 bmdma 0xc040 irq 14
+[    1.345278] ata2: PATA max MWDMA2 cmd 0x170 ctl 0x376 bmdma 0xc048 irq 15
+[    1.351793] tun: Universal TUN/TAP device driver, 1.6
+[    1.352700] Fusion MPT base driver 3.04.20
+[    1.352843] Copyright (c) 1999-2008 LSI Corporation
+[    1.353320] Fusion MPT SPI Host driver 3.04.20
+[    1.355191] ehci_hcd: USB 2.0 'Enhanced' Host Controller (EHCI) Driver
+[    1.355406] ehci-pci: EHCI PCI platform driver
+[    1.356833] ohci_hcd: USB 1.1 'Open' Host Controller (OHCI) Driver
+[    1.357343] ohci-pci: OHCI PCI platform driver
+[    1.357797] uhci_hcd: USB Universal Host Controller Interface driver
+[    1.359219] usbcore: registered new interface driver usb-storage
+[    1.359413] usbcore: registered new interface driver ums-alauda
+[    1.359558] usbcore: registered new interface driver ums-cypress
+[    1.359714] usbcore: registered new interface driver ums-datafab
+[    1.359879] usbcore: registered new interface driver ums_eneub6250
+[    1.360155] usbcore: registered new interface driver ums-freecom
+[    1.360333] usbcore: registered new interface driver ums-isd200
+[    1.360473] usbcore: registered new interface driver ums-jumpshot
+[    1.360632] usbcore: registered new interface driver ums-onetouch
+[    1.360812] usbcore: registered new interface driver ums-realtek
+[    1.360965] usbcore: registered new interface driver ums-sddr09
+[    1.361356] usbcore: registered new interface driver ums-sddr55
+[    1.361523] usbcore: registered new interface driver ums-usbat
+[    1.363698] i8042: PNP: PS/2 Controller [PNP0303:KBD,PNP0f13:MOU] at 0x60,0x64 irq 1,12
+[    1.368752] serio: i8042 KBD port at 0x60,0x64 irq 1
+[    1.370247] serio: i8042 AUX port at 0x60,0x64 irq 12
+[    1.371447] hv_vmbus: registering driver hyperv_keyboard
+[    1.372532] mousedev: PS/2 mouse device common for all mice
+[    1.373800] rtc_cmos 00:05: RTC can wake from S4
+[    1.378606] rtc_cmos 00:05: registered as rtc0
+[    1.379511] rtc_cmos 00:05: setting system clock to 2026-12-04 09:25:43 UTC (1796376343)
+[    1.380909] rtc_cmos 00:05: alarms up to one day, y3k, 242 bytes nvram, hpet irqs
+[    1.381454] IR Sharp protocol handler initialized
+[    1.381565] IR XMP protocol handler initialized
+[    1.381977] device-mapper: uevent: version 1.0.3
+[    1.383373] device-mapper: ioctl: 4.39.0-ioctl (2018-04-03) initialised: dm-devel@redhat.com
+[    1.385357] sdhci: Secure Digital Host Controller Interface driver
+[    1.385474] sdhci: Copyright(c) Pierre Ossman
+[    1.385727] sdhci-pltfm: SDHCI platform and OF driver helper
+[    1.386995] hidraw: raw HID events driver (C) Jiri Kosina
+[    1.388402] usbcore: registered new interface driver usbhid
+[    1.388527] usbhid: USB HID core driver
+[    1.391232] ashmem: initialized
+[    1.393406] oprofile: using NMI interrupt.
+[    1.415454] xt_time: kernel timezone is -0000
+[    1.422783] Initializing XFRM netlink socket
+[    1.423487] NET: Registered protocol family 10
+[    1.433180] Segment Routing with IPv6
+[    1.434388] mip6: Mobile IPv6
+[    1.437385] sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver
+[    1.443905] NET: Registered protocol family 17
+[    1.444407] NET: Registered protocol family 15
+[    1.444874] NET: Registered protocol family 35
+[    1.447710] mce: Using 10 MCE banks
+[    1.449833] registered taskstats version 1
+[    1.449950] Loading compiled-in X.509 certificates
+[    1.450837] Key type ._fscrypt registered
+[    1.450937] Key type .fscrypt registered
+[    1.450998] Key type fscrypt-provisioning registered
+[    1.457845]   Magic number: 6:664:423
+[    1.459444] Unstable clock detected, switching default tracing clock to "global"
+[    1.459444] If you want to keep using the local clock, then add:
+[    1.459444]   "trace_clock=local"
+[    1.459444] on the kernel command line
+[    1.510471] ata2.00: ATAPI: QEMU DVD-ROM, 2.5+, max UDMA/100
+[    1.531008] scsi 1:0:0:0: CD-ROM            QEMU     QEMU DVD-ROM     2.5+ PQ: 0 ANSI: 5
+[    1.536663] sr 1:0:0:0: [sr0] scsi3-mmc drive: 4x/4x cd/rw xa/form2 tray
+[    1.537024] cdrom: Uniform CD-ROM driver Revision: 3.20
+[    1.543850] sr 1:0:0:0: Attached scsi generic sg0 type 5
+[    1.646650] Freeing unused kernel image memory: 1492K
+[    1.647103] Write protecting the kernel read-only data: 18432k
+[    1.651388] Freeing unused kernel image memory: 2016K
+[    1.652245] Freeing unused kernel image memory: 412K
+[    1.652701] rodata_test: all tests were successful
+[    1.652849] Run /init as init process
+[    1.776603] init: init first stage started!
+[    1.780975] init: Using Android DT directory /proc/device-tree/firmware/android/
+[    1.781864] init: First stage mount skipped (missing/incompatible fstab in device tree)
+[    1.782291] init: Skipped setting INIT_AVB_VERSION (not in recovery mode)
+[    1.782881] init: Loading SELinux policy
+[    1.815017] SELinux:  Class process2 not defined in policy.
+[    1.815444] SELinux:  Permission nlmsg_readpriv in class netlink_route_socket not defined in policy.
+[    1.815733] SELinux:  Permission name_connect in class sctp_socket not defined in policy.
+[    1.815828] SELinux:  Permission association in class sctp_socket not defined in policy.
+[    1.816152] SELinux:  Class infiniband_pkey not defined in policy.
+[    1.816219] SELinux:  Class infiniband_endport not defined in policy.
+[    1.816287] SELinux:  Class xdp_socket not defined in policy.
+[    1.816346] SELinux:  Class perf_event not defined in policy.
+[    1.816427] SELinux: the above unknown classes and permissions will be denied
+[    1.817635] SELinux:  policy capability network_peer_controls=1
+[    1.817718] SELinux:  policy capability open_perms=1
+[    1.817780] SELinux:  policy capability extended_socket_class=1
+[    1.817842] SELinux:  policy capability always_check_network=0
+[    1.817901] SELinux:  policy capability cgroup_seclabel=0
+[    1.817955] SELinux:  policy capability nnp_nosuid_transition=0
+[    1.883189] audit: type=1403 audit(1796376344.003:2): auid=4294967295 ses=4294967295 lsm=selinux res=1
+[    1.885676] selinux: SELinux: Loaded policy from /sepolicy
+[    1.885676] 
+[    1.911623] selinux: SELinux: Loaded file_contexts
+[    1.911623] 
+[    1.928563] random: init: uninitialized urandom read (40 bytes read)
+[    1.944788] init: init second stage started!
+[    1.995273] init: Using Android DT directory /proc/device-tree/firmware/android/
+[    1.999251] init: Init cannot set 'ro.boot.hardware' to 'android_x86_64': SELinux permission check failed
+[    2.013391] init: Init cannot set 'ro.serialno' to '': Property type check failed, value doesn't match expected type '(null)'
+[    2.016859] init: Init cannot set 'ro.bootmode' to 'unknown': SELinux permission check failed
+[    2.017662] init: Init cannot set 'ro.baseband' to 'unknown': SELinux permission check failed
+[    2.018381] init: Init cannot set 'ro.bootloader' to 'unknown': SELinux permission check failed
+[    2.018886] init: Init cannot set 'ro.hardware' to 'android_x86_64': SELinux permission check failed
+[    2.019575] init: Init cannot set 'ro.revision' to '0': SELinux permission check failed
+[    2.019948] init: Init cannot set 'ro.boottime.init' to '1723': SELinux permission check failed
+[    2.074674] random: init: uninitialized urandom read (40 bytes read)
+[    2.089385] random: init: uninitialized urandom read (40 bytes read)
+[    2.098962] audit: type=1400 audit(1796376344.218:3): avc:  denied  { map } for  pid=973 comm="init" path="/plat_file_contexts" dev="rootfs" ino=1068 scontext=u:r:vendor_init:s0 tcontext=u:object_r:file_contexts_file:s0 tclass=file permissive=1
+[    2.166646] audit: type=1400 audit(1796376344.287:4): avc:  denied  { dac_read_search } for  pid=1 comm="init" capability=2  scontext=u:r:init:s0 tcontext=u:r:init:s0 tclass=capability permissive=1
+[    2.175924] ueventd: ueventd started!
+[    2.183694] selinux: SELinux: Loaded file_contexts
+[    2.183694] 
+[    2.185218] ueventd: Parsing file /ueventd.rc...
+[    2.192561] ueventd: Parsing file /vendor/ueventd.rc...
+[    2.192871] ueventd: Unable to read config file '/vendor/ueventd.rc': open() failed: No such file or directory
+[    2.193278] ueventd: Parsing file /odm/ueventd.rc...
+[    2.193436] ueventd: Unable to read config file '/odm/ueventd.rc': open() failed: No such file or directory
+[    2.194940] ueventd: Parsing file /ueventd..rc...
+[    2.195362] ueventd: Unable to read config file '/ueventd..rc': open() failed: No such file or directory
+[    2.203917] ueventd: [libfs_mgr]fs_mgr_read_fstab_dt(): failed to read fstab from dt
+[    7.269630] ueventd: Parsing file /system/etc/modules.blacklist...
+[    7.269968] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[    7.370491] ueventd: Parsing file /system/etc/modules.blacklist...
+[    7.370777] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[    7.471460] ueventd: Parsing file /system/etc/modules.blacklist...
+[    7.471730] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[    7.572269] ueventd: Parsing file /system/etc/modules.blacklist...
+[    7.572505] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[    7.672908] ueventd: Parsing file /system/etc/modules.blacklist...
+[    7.673388] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   12.303345] ueventd: Parsing file /system/etc/modules.blacklist...
+[   12.303725] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   12.404451] ueventd: Parsing file /system/etc/modules.blacklist...
+[   12.404818] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   12.505496] ueventd: Parsing file /system/etc/modules.blacklist...
+[   12.505916] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   12.606726] ueventd: Parsing file /system/etc/modules.blacklist...
+[   12.607466] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   12.708414] ueventd: Parsing file /system/etc/modules.blacklist...
+[   12.708795] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   17.341405] ueventd: Parsing file /system/etc/modules.blacklist...
+[   17.341802] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   17.442397] ueventd: Parsing file /system/etc/modules.blacklist...
+[   17.442759] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   17.543449] ueventd: Parsing file /system/etc/modules.blacklist...
+[   17.543827] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   17.644387] ueventd: Parsing file /system/etc/modules.blacklist...
+[   17.644788] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   17.746757] ueventd: Parsing file /system/etc/modules.blacklist...
+[   17.747626] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   22.381223] ueventd: Parsing file /system/etc/modules.blacklist...
+[   22.381527] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   22.482692] ueventd: Parsing file /system/etc/modules.blacklist...
+[   22.483481] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   22.584362] ueventd: Parsing file /system/etc/modules.blacklist...
+[   22.584743] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   22.685258] ueventd: Parsing file /system/etc/modules.blacklist...
+[   22.685785] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   22.786571] ueventd: Parsing file /system/etc/modules.blacklist...
+[   22.786986] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   27.426463] ueventd: Parsing file /system/etc/modules.blacklist...
+[   27.427558] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   27.528343] ueventd: Parsing file /system/etc/modules.blacklist...
+[   27.528688] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   27.629270] ueventd: Parsing file /system/etc/modules.blacklist...
+[   27.629581] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   27.730522] ueventd: Parsing file /system/etc/modules.blacklist...
+[   27.730895] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   27.831486] ueventd: Parsing file /system/etc/modules.blacklist...
+[   27.831837] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   32.460403] ueventd: Parsing file /system/etc/modules.blacklist...
+[   32.460717] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   32.561318] ueventd: Parsing file /system/etc/modules.blacklist...
+[   32.561586] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   32.662643] ueventd: Parsing file /system/etc/modules.blacklist...
+[   32.664427] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   32.765304] ueventd: Parsing file /system/etc/modules.blacklist...
+[   32.765655] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   32.866324] ueventd: Parsing file /system/etc/modules.blacklist...
+[   32.866661] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   37.496831] ueventd: Parsing file /system/etc/modules.blacklist...
+[   37.497491] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   37.597983] ueventd: Parsing file /system/etc/modules.blacklist...
+[   37.598450] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   37.698911] ueventd: Parsing file /system/etc/modules.blacklist...
+[   37.699363] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   37.799909] ueventd: Parsing file /system/etc/modules.blacklist...
+[   37.800463] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   37.901024] ueventd: Parsing file /system/etc/modules.blacklist...
+[   37.901428] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   42.529648] ueventd: Parsing file /system/etc/modules.blacklist...
+[   42.530009] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   42.630845] ueventd: Parsing file /system/etc/modules.blacklist...
+[   42.631388] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   42.731913] ueventd: Parsing file /system/etc/modules.blacklist...
+[   42.732366] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   42.832977] ueventd: Parsing file /system/etc/modules.blacklist...
+[   42.833316] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   42.933953] ueventd: Parsing file /system/etc/modules.blacklist...
+[   42.934579] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   47.563231] ueventd: Parsing file /system/etc/modules.blacklist...
+[   47.563531] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   47.664229] ueventd: Parsing file /system/etc/modules.blacklist...
+[   47.664577] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   47.765387] ueventd: Parsing file /system/etc/modules.blacklist...
+[   47.765787] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   47.866342] ueventd: Parsing file /system/etc/modules.blacklist...
+[   47.866676] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   47.967283] ueventd: Parsing file /system/etc/modules.blacklist...
+[   47.967582] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   52.601707] ueventd: Parsing file /system/etc/modules.blacklist...
+[   52.602390] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   52.703703] ueventd: Parsing file /system/etc/modules.blacklist...
+[   52.705143] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   52.813827] ueventd: Parsing file /system/etc/modules.blacklist...
+[   52.814403] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   52.914968] ueventd: Parsing file /system/etc/modules.blacklist...
+[   52.915446] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   53.016447] ueventd: Parsing file /system/etc/modules.blacklist...
+[   53.016819] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   57.651863] ueventd: Parsing file /system/etc/modules.blacklist...
+[   57.652318] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   57.752850] ueventd: Parsing file /system/etc/modules.blacklist...
+[   57.753391] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   57.854249] ueventd: Parsing file /system/etc/modules.blacklist...
+[   57.854679] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   57.955243] ueventd: Parsing file /system/etc/modules.blacklist...
+[   57.955532] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   58.056391] ueventd: Parsing file /system/etc/modules.blacklist...
+[   58.056728] ueventd: Unable to read config file '/system/etc/modules.blacklist': open() failed: No such file or directory
+[   62.182414] init: wait for '/dev/.coldboot_done' timed out and took 60006ms
+[   62.182783] init: Timed out waiting for /dev/.coldboot_done
+[   62.183421] init: Reboot start, reason: reboot, rebootTarget: bootloader
+[   62.184055] init: Init cannot set 'persist.sys.boot.reason' to 'reboot': SELinux permission check failed
+[   62.186912] init: Shutdown timeout: 6000 ms
+[   62.188361] init: terminating init services
+[   62.189446] init: Terminating running services took 6ms with remaining services:0
+[   62.189800] init: vold not running, skipping vold shutdown
+[   62.296148] init: powerctl_shutdown_time_ms:112:0
+[   62.296148] init: Reboot ending, jumping to kernel
+[   62.307571] reboot: Restarting system with command 'bootloader'
+[   62.308967] reboot: machine restart
