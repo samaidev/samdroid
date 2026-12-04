@@ -47,7 +47,10 @@ class VNC:
         self.s.sendall(struct.pack(">B", 0))  # ClientInit: exclusive=0
         si = self._rx(24)
         self.w, self.h = struct.unpack(">HH", si[:4])
-        # ServerInit pixel format follows; we accept server default (often BGRA 32bpp).
+        # Force 32bpp BGRA little-endian + true-colour, then raw-only encodings
+        self.s.sendall(struct.pack(">B3sBBBBHHHBBB3s", 0, b"\x00\x00\x00", 32, 24,
+                                   0, 1, 255, 255, 255, 0, 8, 16, b"\x00\x00\x00"))
+        self.s.sendall(struct.pack(">BxH", 2, 1) + struct.pack(">i", 0))  # SetEncodings: raw
         self.name_len = struct.unpack(">H", si[20:22])[0]
         self.name = self._rx(self.name_len).decode("utf-8", "replace")
         # extra greeting some servers send (e.g. 'QEMU' over serial-mux setups)
@@ -100,8 +103,8 @@ class VNC:
     # ---- screen ----
     def framebuffer(self):
         self.s.sendall(struct.pack(">BBHHHH", 3, 0, 0, 0, self.w, self.h))
-        time.sleep(1.2)
-        self.s.settimeout(3)
+        time.sleep(1.0)
+        self.s.settimeout(6)
         raw = b""
         try:
             while True:
@@ -109,29 +112,45 @@ class VNC:
                 if not c:
                     break
                 raw += c
+                # header says how much to expect; keep reading until we have all
+                if len(raw) >= 4 and raw[0] == 0:
+                    nrect = struct.unpack(">H", raw[2:4])[0]
+                    need = self._update_size(raw, nrect)
+                    if need and len(raw) >= need:
+                        break
         except socket.timeout:
             pass
         self.s.settimeout(15)
-        idx = raw.find(b"\x00\x00\x00\x00")  # FramebufferUpdate: type0 pad0
-        if idx < 0 or idx + 4 > len(raw):
-            raise RuntimeError(f"no framebuffer update (got {len(raw)}B)")
-        nrect = struct.unpack(">H", raw[idx + 2:idx + 4])[0]
-        off = idx + 4
+        if len(raw) < 4 or raw[0] != 0:
+            raise RuntimeError(f"no framebuffer update (got {len(raw)}B, head={raw[:8].hex() if raw else '-'})")
+        nrect = struct.unpack(">H", raw[2:4])[0]
+        off = 4
         rects = []
         for _ in range(nrect):
             x, y, rw, rh = struct.unpack(">HHHH", raw[off:off + 8])
             enc = struct.unpack(">i", raw[off + 8:off + 12])[0]
             off += 12
-            size = 0
-            if enc == 0:
-                size = rw * rh * 4
-            elif enc == 1:  # CopyRect
-                size = 4
-            elif enc in (2, 5) or enc < 0:  # Hextile/ZRLE/Tight need more parse — raw assumed
-                size = 0
+            size = rw * rh * 4 if enc == 0 else 0
             rects.append((x, y, rw, rh, enc, off, size))
             off += size
         return rects, raw
+
+    def _update_size(self, raw, nrect):
+        """total bytes a FramebufferUpdate will occupy, or None if header not complete"""
+        off = 4
+        try:
+            for _ in range(nrect):
+                if off + 12 > len(raw):
+                    return None
+                rw, rh = struct.unpack(">HH", raw[off + 4:off + 8])
+                enc = struct.unpack(">i", raw[off + 8:off + 12])[0]
+                off += 12
+                if enc != 0:
+                    return None  # non-raw: bail, caller parses what it can
+                off += rw * rh * 4
+            return off
+        except struct.error:
+            return None
 
     def shot(self, out_png):
         from PIL import Image
