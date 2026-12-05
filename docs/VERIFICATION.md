@@ -238,3 +238,44 @@ moment the list renders; or 32bpp VESA probe for a stable hwc post path.
 - THS (同花顺): installed (package:com.hexin.plat.android) but dies within
   ~100 ms of launch, restart-loop, no crash logs → splash capture window not
   viable; documented as emulator-detection suspect (libhoudini present).
+
+## 13. THS instant-death root cause & masking campaign (fourth session)
+
+**Root cause confirmed by logcat capture**: THS (com.hexin.plat.android) does
+NOT crash — the process exits silently within ~100 ms (ActivityManager logs
+`has died: fore TPSL` in a tight restart loop, no tombstone, no FATAL, no
+signal). This is classic **environment self-check exit**: the app detects
+emulator markers and quits on purpose. Detection surface captured via serial:
+
+| prop | value (before mask) |
+|---|---|
+| ro.product.manufacturer | QEMU |
+| ro.product.brand / model | Android-x86 / Standard PC (i440FX + PIIX, 1996) |
+| ro.build.fingerprint | Android-x86/...:userdebug/test-keys |
+| ro.hardware | android_x86_64 |
+
+**Masking progress achieved**:
+- VM relaunched with QEMU `-smbios` tables → guest `/sys/class/dmi/id/`
+  now reports `MIX 2` / `Xiaomi` (verified via serial).
+- After reboot `ro.product.model=MIX 2`, `ro.product.manufacturer=Xiaomi`
+  (init reads SMBIOS/DMI on this android-x86 build), `ro.kernel.qemu=0`
+  set successfully.
+- `setprop` on the remaining ro.* (brand/fingerprint/tags/hardware) is
+  rejected by the property service (14/14 failed) — these are frozen after
+  boot; runtime patching requires mmap-edit of
+  `/dev/__properties__/u:object_r:default_prop:s0` (offsets located:
+  test-keys@2956/5588, android_x86_64@0/629/2956/5588) — needs a real
+  resetprop binary or a dd byte-patch script, not yet done.
+- `remount,rw /system` fails: loop1 backed by /sfs/system.img opened
+  read-only (EIO on remount) — build.prop edit requires rebuilding the
+  system image.
+- Zygote on the new boot ends in a restart loop (signal 6 / SIGABRT,
+  `app_process32` AVC denials on /vendor) — the new boot has not yet
+  reached boot_completed; THS survival test therefore could not re-run
+  on the masked VM before session budget ran out.
+
+**Next steps for full fix**: (1) patch property area in place (dd at the
+offsets above) for the frozen ro.* keys; or (2) rebuild system.img with
+masked build.prop (mask_props.sh is in scripts/); (3) resolve zygote SIGABRT
+(likely needs `setprop ro.boot.hardware` before system_server start, or the
+audit AVC denials hint a /vendor tmpfs symlink fix).
